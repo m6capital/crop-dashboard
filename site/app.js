@@ -49,7 +49,13 @@
   function setupDate(dates) {
     const sel = $('#f-date');
     const ds = [...dates].sort().reverse();
-    if (!ds.includes(state.date)) state.date = ds[0] || '';
+    // a date this tab lacks (e.g. a crop-watch date older than the kept weather maps) falls back to the
+    // nearest date it has (ties go to the later one); no date at all means the latest
+    if (!ds.includes(state.date)) {
+      const t = Date.parse(state.date);
+      state.date = isNaN(t) ? (ds[0] || '')
+        : ds.reduce((b, d) => Math.abs(Date.parse(d) - t) < Math.abs(Date.parse(b) - t) ? d : b, ds[0] || '');
+    }
     sel.innerHTML = ds.map(d => `<option value="${d}">${fmtDate(d)}${d === ds[0] ? ' (latest)' : ''}</option>`).join('');
     sel.value = state.date;
   }
