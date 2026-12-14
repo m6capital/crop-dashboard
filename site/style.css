@@ -52,3 +52,4 @@ h2.sec:first-child { margin-top: 0; }
 .lb-x { top: 14px; right: 18px; } .lb-prev { left: 14px; top: 50%; } .lb-next { right: 14px; top: 50%; }
 .foot { text-align: center; font-size: 12px; color: var(--muted); padding: 20px; border-top: 1px solid var(--line); }
 @media (max-width: 700px) { main, .filters, .tabs, .top { padding-left: 12px; padding-right: 12px; } .grid { grid-template-columns: 1fr; } .report { padding: 4px 12px 16px; } }
+[hidden] { display: none !important; }
