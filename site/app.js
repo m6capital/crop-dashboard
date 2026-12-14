@@ -6,6 +6,15 @@
   const NA = ['Morocco','Algeria','Tunisia'];
   const ALIAS = {'United States': ['United States','United States of America','USA'], 'European Union': EU, 'North Africa': NA,
     'South America': ['Argentina','Brazil','Paraguay','Uruguay','Bolivia'], 'Southeast Asia': ['Malaysia','Indonesia']};
+  // crop-watch country -> Daily Weather map region
+  const WX_REGION = {'United States': 'united_states', 'United States of America': 'united_states', 'Canada': 'canada',
+    'Mexico': 'north_america', 'Argentina': 'argentina', 'Brazil': 'brazil', 'Paraguay': 'south_america', 'Uruguay': 'south_america',
+    'Bolivia': 'south_america', 'Ukraine': 'ukraine', 'Russia': 'russia_kazakhstan', 'Kazakhstan': 'russia_kazakhstan',
+    'Morocco': 'north_africa', 'Algeria': 'north_africa', 'Tunisia': 'north_africa', 'South Africa': 'south_africa',
+    'China': 'china', 'India': 'india', 'Australia': 'australia', 'Malaysia': 'southeast_asia', 'Indonesia': 'southeast_asia',
+    'United Kingdom': 'europe_black_sea'};
+  EU.forEach(c => WX_REGION[c] = 'europe_black_sea');
+  const CROP_KEY = {Wheat: 'wheat', Corn: 'corn', Soybeans: 'soybeans', 'Oil palm': 'oil_palm'};
   const CROP_WORD = {wheat: 'Wheat', corn: 'Corn', soybeans: 'Soybeans', oil_palm: 'Oil palm'};
   const TAB_FILTERS = {
     watch: ['crop','country','date'], soil: ['country','date'], weather: ['date','region','window','var'],
@@ -13,7 +22,7 @@
   };
   const $ = s => document.querySelector(s);
   const main = $('#main');
-  let M = null, state = {tab: 'watch', crop: '', country: '', date: '', kind: '', var: '', region: '', window: '15'}, gallery = [];
+  let M = null, state = {tab: 'watch', crop: '', country: '', date: '', kind: '', var: '', region: '', window: '15', open: ''}, gallery = [];
 
   const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
   const names = c => ALIAS[c] || [c];
@@ -93,7 +102,18 @@
         if (want && ci >= 0) ok = want.some(w => td[ci].textContent.trim() === w);
         if (cropWord && ki >= 0) ok = ok && td[ki].textContent.trim() === cropWord;
         tr.hidden = !ok;
-        if (co >= 0) { const c = td[co].textContent; td[co].className = c.startsWith('High') ? 'hi' : c.startsWith('Medium') ? 'md' : ''; }
+        if (co >= 0) {
+          const cell = td[co], c = cell.textContent.trim();
+          cell.className = c.startsWith('High') ? 'hi' : c.startsWith('Medium') ? 'md' : '';
+          const country = ci >= 0 ? td[ci].textContent.trim() : '';
+          const reg = WX_REGION[country];
+          const crop = ki >= 0 ? CROP_KEY[td[ki].textContent.trim()] : CROP_KEY[t.dataset.sec];
+          if (reg && !cell.querySelector('a')) {
+            const p = new URLSearchParams({tab: 'weather', region: reg, window: '15', var: 'precip', date: state.date, open: '1'});
+            if (crop) p.set('crop', crop);
+            cell.innerHTML = `<a class="wxlink" href="#${p}" title="15-day precipitation, % of normal: ${esc(country)}">${esc(c)} &#8599;</a>`;
+          }
+        }
       });
     });
   }
@@ -126,6 +146,7 @@
       h += '<h2 class="sec">Weather stations reporting</h2>' + grid(W.stations.filter(s => !state.region || s.title.toLowerCase().startsWith((W.regions[state.region] || '').toLowerCase())));
     }
     main.innerHTML = h;
+    if (state.open && items.length) { state.open = ''; openLb(0); }
   }
 
   function staticFilter(kinds) {
@@ -183,6 +204,8 @@
   main.addEventListener('click', e => { const c = e.target.closest('.card'); if (c) openLb(+c.dataset.i); });
 
   /* ---------- wiring ---------- */
+  const DEFAULTS = {...state};
+  window.addEventListener('hashchange', () => { if (!M) return; Object.assign(state, DEFAULTS); readHash(); lb.hidden = true; render(); window.scrollTo(0, 0); });
   document.querySelectorAll('#tabs button').forEach(b => b.onclick = () => { state.tab = b.dataset.tab; render(); });
   [['#f-crop','crop'],['#f-country','country'],['#f-date','date'],['#f-kind','kind'],['#f-var','var'],['#f-region','region'],['#f-window','window']].forEach(([s, k]) =>
     $(s).onchange = e => { state[k] = e.target.value; render(); });
