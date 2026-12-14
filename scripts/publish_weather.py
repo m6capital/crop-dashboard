@@ -29,9 +29,20 @@ REGION_LABEL = {
 }
 
 
+GIT_ENV = dict(os.environ, GIT_AUTHOR_NAME='M6 dashboard bot', GIT_AUTHOR_EMAIL='noreply@anthropic.com',
+               GIT_COMMITTER_NAME='M6 dashboard bot', GIT_COMMITTER_EMAIL='noreply@anthropic.com')
+
+
 def git(repo, *args, check=True):
     print('+ git', ' '.join(args))
-    return subprocess.run(['git', '-C', str(repo), *args], check=check)
+    return subprocess.run(['git', '-C', str(repo), *args], check=check, env=GIT_ENV)
+
+
+def sync(repo):
+    """Rebase local commits onto origin/main; abort and stop on any failure."""
+    if git(repo, 'pull', '--rebase', 'origin', 'main', check=False).returncode != 0:
+        git(repo, 'rebase', '--abort', check=False)
+        sys.exit('git pull --rebase failed; nothing was published.')
 
 
 def webp(src, dst_base, full=1600, thumb=420):
@@ -64,7 +75,7 @@ def main():
 
     if not (repo / '.git').exists():
         subprocess.run(['git', 'clone', '--depth', '1', REPO_URL, str(repo)], check=True)
-    git(repo, 'pull', '--rebase', 'origin', 'main', check=False)
+    sync(repo)
 
     site = repo / 'site'
     out = site / 'img' / 'weather'
@@ -103,15 +114,14 @@ def main():
     git(repo, 'add', '-A', 'site/img/weather', 'site/data/weather.json')
     if subprocess.run(['git', '-C', str(repo), 'diff', '--cached', '--quiet']).returncode == 0:
         print('No changes to publish.'); return
-    git(repo, '-c', 'user.name=M6 dashboard bot', '-c', 'user.email=noreply@anthropic.com',
-        'commit', '-q', '-m', f'Daily weather maps {dates[-1] if dates else ""}')
+    git(repo, 'commit', '-q', '-m', f'Daily weather maps {dates[-1] if dates else ""}')
     if a.no_push:
         return
     for _ in range(3):
-        git(repo, 'pull', '--rebase', 'origin', 'main', check=False)
+        sync(repo)
         if git(repo, 'push', 'origin', 'HEAD:main', check=False).returncode == 0:
             print('Published.'); return
-    sys.exit('Push failed.')
+    sys.exit('Push failed; nothing was published.')
 
 
 if __name__ == '__main__':
