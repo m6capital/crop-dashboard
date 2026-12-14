@@ -1,6 +1,6 @@
 # M6 Crop & Weather Dashboard (private)
 
-Static site in `site/`, served by Cloudflare Pages (build command: none, output directory: `site`) and locked with Cloudflare Access (email allowlist, one-time PIN).
+Static site in `site/`, served by Cloudflare Workers static assets (Git-connected; `wrangler.jsonc` points at `site/`), URL https://crop-dashboard.chris-da4.workers.dev and locked with Cloudflare Access (email allowlist, one-time PIN).
 
 Tabs: Crop Moisture Watch, Soil Moisture, Daily Weather, Crop Area Maps, Crop Calendars, Climates. Filters by crop, country, date. Filter state is in the URL hash, so links can be shared.
 
