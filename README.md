@@ -1,0 +1,11 @@
+# M6 Crop & Weather Dashboard (private)
+
+Static site in `site/`, served by Cloudflare Pages (build command: none, output directory: `site`) and locked with Cloudflare Access (email allowlist, one-time PIN).
+
+Tabs: Crop Moisture Watch, Soil Moisture, Daily Weather, Crop Area Maps, Crop Calendars, Climates. Filters by crop, country, date. Filter state is in the URL hash, so links can be shared.
+
+## Updating
+`bash scripts/publish.sh` (run in a Crop Maps project thread) rebuilds `site/` from `/mnt/project-files` (logo-stamped maps, soil moisture daily maps, crop watch reports), keeps the last 30 days of daily items (PDFs 7 days), and pushes. Cloudflare redeploys within about a minute.
+
+- `scripts/build_dashboard.py` – converts PNGs to WebP (max 2000 px, plus 520 px thumbnails), writes `site/data/manifest.json` and report HTML. Only changed images are re-encoded (`site/data/cache.json`).
+- Daily Weather maps: put each day's PNGs in `/mnt/project-files/dashboard-weather/YYYY-MM-DD/` (name containing precip/pct, tmax or tmin).

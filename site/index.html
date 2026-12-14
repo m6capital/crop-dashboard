@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>M6 Crop &amp; Weather Dashboard</title>
+<link rel="icon" href="assets/favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <img src="assets/m6_logo.png" alt="M6 Capital Management" class="logo">
+  <div class="ttl">
+    <h1>Crop &amp; Weather Dashboard</h1>
+    <div class="sub" id="updated"></div>
+  </div>
+</header>
+
+<nav class="tabs" id="tabs" role="tablist">
+  <button data-tab="watch">Crop Moisture Watch</button>
+  <button data-tab="soil">Soil Moisture</button>
+  <button data-tab="weather">Daily Weather</button>
+  <button data-tab="area">Crop Area Maps</button>
+  <button data-tab="calendar">Crop Calendars</button>
+  <button data-tab="climate">Climates</button>
+</nav>
+
+<section class="filters" id="filters">
+  <label>Crop
+    <select id="f-crop">
+      <option value="">All crops</option>
+      <option value="wheat">Wheat</option>
+      <option value="corn">Corn</option>
+      <option value="soybeans">Soybeans</option>
+      <option value="oil_palm">Oil palm</option>
+    </select>
+  </label>
+  <label>Country / region
+    <select id="f-country"><option value="">All</option></select>
+  </label>
+  <label id="date-wrap">Date
+    <select id="f-date"></select>
+  </label>
+  <label id="kind-wrap">Show
+    <select id="f-kind">
+      <option value="">Climographs and station maps</option>
+      <option value="climograph">Climographs only</option>
+      <option value="stations">Station maps only</option>
+    </select>
+  </label>
+  <label id="var-wrap">Variable
+    <select id="f-var">
+      <option value="">All</option>
+      <option value="precip">Precipitation</option>
+      <option value="tmax">Max temperature</option>
+      <option value="tmin">Min temperature</option>
+    </select>
+  </label>
+</section>
+
+<main id="main"></main>
+
+<div id="lb" class="lb" hidden>
+  <button class="lb-x" aria-label="Close">&times;</button>
+  <button class="lb-prev" aria-label="Previous">&#8249;</button>
+  <button class="lb-next" aria-label="Next">&#8250;</button>
+  <div class="lb-body"><img alt=""></div>
+  <div class="lb-cap"></div>
+</div>
+
+<footer class="foot">
+  Private dashboard of M6 Capital Management, LLC. Sources and base years are printed on each map. Weather in °F and inches.
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

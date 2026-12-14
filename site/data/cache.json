@@ -1,0 +1,1277 @@
+{
+"img/maps/Argentina/argentina_climographs_1": {
+"h": 2000,
+"key": "1018903:1796649347",
+"w": 1414
+},
+"img/maps/Argentina/argentina_climographs_2": {
+"h": 1585,
+"key": "546104:1796649347",
+"w": 2000
+},
+"img/maps/Argentina/argentina_corn_crop_calendar": {
+"h": 609,
+"key": "235851:1796649347",
+"w": 2000
+},
+"img/maps/Argentina/argentina_corn_departments_2025-26": {
+"h": 2000,
+"key": "658959:1796653189",
+"w": 1600
+},
+"img/maps/Argentina/argentina_soybean_crop_calendar": {
+"h": 609,
+"key": "206827:1796649347",
+"w": 2000
+},
+"img/maps/Argentina/argentina_soybeans_departments_2025-26": {
+"h": 2000,
+"key": "659204:1796653189",
+"w": 1600
+},
+"img/maps/Argentina/argentina_weather_stations": {
+"h": 1833,
+"key": "475378:1796649347",
+"w": 2000
+},
+"img/maps/Argentina/argentina_wheat_crop_calendar": {
+"h": 702,
+"key": "238813:1796649347",
+"w": 2000
+},
+"img/maps/Argentina/argentina_wheat_departments_2025-26": {
+"h": 2000,
+"key": "690602:1796653189",
+"w": 1520
+},
+"img/maps/Australia/australia_climographs_1": {
+"h": 2000,
+"key": "825390:1796649347",
+"w": 1859
+},
+"img/maps/Australia/australia_climographs_2": {
+"h": 1110,
+"key": "355703:1796649347",
+"w": 2000
+},
+"img/maps/Australia/australia_weather_stations": {
+"h": 1200,
+"key": "387600:1796649347",
+"w": 2000
+},
+"img/maps/Australia/australia_wheat_crop_calendar": {
+"h": 797,
+"key": "243366:1796649348",
+"w": 2000
+},
+"img/maps/Australia/australia_wheat_sa2_2024-25": {
+"h": 1728,
+"key": "610628:1796653190",
+"w": 2000
+},
+"img/maps/Bolivia/bolivia_corn_departments_2024-25": {
+"h": 1800,
+"key": "318275:1796649348",
+"w": 1600
+},
+"img/maps/Bolivia/bolivia_soybeans_departments_2024-25": {
+"h": 1800,
+"key": "272388:1796649348",
+"w": 1600
+},
+"img/maps/Brazil/brazil_climographs_1": {
+"h": 2000,
+"key": "718374:1796649348",
+"w": 1607
+},
+"img/maps/Brazil/brazil_climographs_2": {
+"h": 2000,
+"key": "830911:1796649348",
+"w": 1586
+},
+"img/maps/Brazil/brazil_corn_1st_crop_municipalities_2025": {
+"h": 2000,
+"key": "941159:1796653190",
+"w": 1887
+},
+"img/maps/Brazil/brazil_corn_crop_calendar": {
+"h": 800,
+"key": "283633:1796649348",
+"w": 2000
+},
+"img/maps/Brazil/brazil_corn_safrinha_municipalities_2025": {
+"h": 2000,
+"key": "904492:1796653191",
+"w": 1887
+},
+"img/maps/Brazil/brazil_corn_total_municipalities_2025": {
+"h": 2000,
+"key": "1019966:1796653191",
+"w": 1887
+},
+"img/maps/Brazil/brazil_soybean_crop_calendar": {
+"h": 895,
+"key": "252641:1796649348",
+"w": 2000
+},
+"img/maps/Brazil/brazil_soybeans_municipalities_2025": {
+"h": 2000,
+"key": "971131:1796653191",
+"w": 1887
+},
+"img/maps/Brazil/brazil_weather_stations": {
+"h": 1462,
+"key": "578576:1796649349",
+"w": 2000
+},
+"img/maps/Brazil/brazil_wheat_crop_calendar": {
+"h": 702,
+"key": "238469:1796649349",
+"w": 2000
+},
+"img/maps/Brazil/brazil_wheat_municipalities_2025": {
+"h": 2000,
+"key": "951171:1796653191",
+"w": 1673
+},
+"img/maps/Canada/canada_all_wheat_census_divisions_2021": {
+"h": 1547,
+"key": "822706:1796653192",
+"w": 2000
+},
+"img/maps/Canada/canada_climographs_1": {
+"h": 2000,
+"key": "952050:1796649349",
+"w": 1724
+},
+"img/maps/Canada/canada_climographs_2": {
+"h": 1689,
+"key": "688729:1796649349",
+"w": 2000
+},
+"img/maps/Canada/canada_corn_crop_calendar": {
+"h": 514,
+"key": "192344:1796649349",
+"w": 2000
+},
+"img/maps/Canada/canada_corn_grain_census_divisions_2021": {
+"h": 1147,
+"key": "620685:1796653192",
+"w": 2000
+},
+"img/maps/Canada/canada_durum_census_divisions_2021": {
+"h": 1547,
+"key": "808291:1796653192",
+"w": 2000
+},
+"img/maps/Canada/canada_spring_wheat_census_divisions_2021": {
+"h": 1547,
+"key": "825786:1796653193",
+"w": 2000
+},
+"img/maps/Canada/canada_weather_stations": {
+"h": 1067,
+"key": "465479:1796649350",
+"w": 2000
+},
+"img/maps/Canada/canada_wheat_crop_calendar": {
+"h": 606,
+"key": "218741:1796649350",
+"w": 2000
+},
+"img/maps/Canada/canada_winter_wheat_census_divisions_2021": {
+"h": 1547,
+"key": "837413:1796653193",
+"w": 2000
+},
+"img/maps/China/china_climographs_1": {
+"h": 2000,
+"key": "1000963:1796649350",
+"w": 1607
+},
+"img/maps/China/china_climographs_2": {
+"h": 1817,
+"key": "729635:1796649350",
+"w": 2000
+},
+"img/maps/China/china_corn_crop_calendar": {
+"h": 705,
+"key": "248857:1796649350",
+"w": 2000
+},
+"img/maps/China/china_corn_prefectures_2023": {
+"h": 1700,
+"key": "1071701:1796653194",
+"w": 2000
+},
+"img/maps/China/china_corn_provinces_2023": {
+"h": 1792,
+"key": "763082:1796653194",
+"w": 2000
+},
+"img/maps/China/china_soybean_crop_calendar": {
+"h": 609,
+"key": "212477:1796649350",
+"w": 2000
+},
+"img/maps/China/china_soybeans_prefectures_2023": {
+"h": 1700,
+"key": "1047021:1796653194",
+"w": 2000
+},
+"img/maps/China/china_soybeans_provinces_2023": {
+"h": 1827,
+"key": "623290:1796653195",
+"w": 2000
+},
+"img/maps/China/china_weather_stations": {
+"h": 1429,
+"key": "603719:1796649351",
+"w": 2000
+},
+"img/maps/China/china_wheat_crop_calendar": {
+"h": 702,
+"key": "248542:1796649350",
+"w": 2000
+},
+"img/maps/China/china_wheat_prefectures_2023": {
+"h": 1700,
+"key": "1017690:1796653195",
+"w": 2000
+},
+"img/maps/China/china_wheat_provinces_2023": {
+"h": 1792,
+"key": "737653:1796653195",
+"w": 2000
+},
+"img/maps/EU/eu_climographs_1": {
+"h": 2000,
+"key": "932027:1796649351",
+"w": 1724
+},
+"img/maps/EU/eu_climographs_2": {
+"h": 2000,
+"key": "900109:1796649351",
+"w": 1724
+},
+"img/maps/EU/eu_climographs_3": {
+"h": 2000,
+"key": "920006:1796649351",
+"w": 1724
+},
+"img/maps/EU/eu_climographs_4": {
+"h": 1331,
+"key": "537069:1796649351",
+"w": 2000
+},
+"img/maps/EU/eu_corn_crop_calendar": {
+"h": 609,
+"key": "211836:1796649352",
+"w": 2000
+},
+"img/maps/EU/eu_grain_maize_nuts2_latest": {
+"h": 2000,
+"key": "1001879:1796653196",
+"w": 1826
+},
+"img/maps/EU/eu_weather_stations": {
+"h": 1400,
+"key": "1238609:1796649351",
+"w": 2000
+},
+"img/maps/EU/eu_wheat_crop_calendar": {
+"h": 702,
+"key": "242783:1796649352",
+"w": 2000
+},
+"img/maps/EU/eu_wheat_nuts2_latest": {
+"h": 2000,
+"key": "1040070:1796653196",
+"w": 1826
+},
+"img/maps/Global/global_corn_area_map": {
+"h": 1231,
+"key": "2549846:1796654034",
+"w": 2000
+},
+"img/maps/Global/global_corn_consolidated_crop_calendar": {
+"h": 2000,
+"key": "1228283:1796649352",
+"w": 1310
+},
+"img/maps/Global/global_corn_crop_calendar": {
+"h": 2000,
+"key": "887065:1796649352",
+"w": 1657
+},
+"img/maps/Global/global_soybean_crop_calendar": {
+"h": 1484,
+"key": "502420:1796649352",
+"w": 2000
+},
+"img/maps/Global/global_soybeans_area_map": {
+"h": 1231,
+"key": "1933720:1796654035",
+"w": 2000
+},
+"img/maps/Global/global_soybeans_consolidated_crop_calendar": {
+"h": 2000,
+"key": "831291:1796649352",
+"w": 1820
+},
+"img/maps/Global/global_weather_stations": {
+"h": 1075,
+"key": "678871:1796649352",
+"w": 2000
+},
+"img/maps/Global/global_wheat_area_map": {
+"h": 1231,
+"key": "2489952:1796654033",
+"w": 2000
+},
+"img/maps/Global/global_wheat_consolidated_crop_calendar": {
+"h": 2000,
+"key": "1406535:1796649353",
+"w": 1160
+},
+"img/maps/Global/global_wheat_crop_calendar": {
+"h": 2000,
+"key": "1139386:1796649352",
+"w": 1382
+},
+"img/maps/India/india_climographs_1": {
+"h": 2000,
+"key": "839743:1796649353",
+"w": 1859
+},
+"img/maps/India/india_climographs_2": {
+"h": 1562,
+"key": "596818:1796649353",
+"w": 2000
+},
+"img/maps/India/india_weather_stations": {
+"h": 1500,
+"key": "574228:1796649353",
+"w": 2000
+},
+"img/maps/India/india_wheat_crop_calendar": {
+"h": 797,
+"key": "291428:1796649353",
+"w": 2000
+},
+"img/maps/India/india_wheat_districts_2024-25": {
+"h": 2000,
+"key": "968773:1796653196",
+"w": 1760
+},
+"img/maps/Indonesia/indonesia_climographs_1": {
+"h": 2000,
+"key": "535878:1796653056",
+"w": 1919
+},
+"img/maps/Indonesia/indonesia_climographs_2": {
+"h": 1513,
+"key": "395424:1796653057",
+"w": 2000
+},
+"img/maps/Indonesia/indonesia_oil_palm_regencies_2023": {
+"h": 1106,
+"key": "1030306:1796653055",
+"w": 2000
+},
+"img/maps/Indonesia/indonesia_oil_palm_regencies_2023_sumatra_kalimantan": {
+"h": 1150,
+"key": "971893:1796653056",
+"w": 2000
+},
+"img/maps/Malaysia/malaysia_climographs": {
+"h": 1949,
+"key": "461814:1796653056",
+"w": 2000
+},
+"img/maps/Malaysia/malaysia_oil_palm_districts_2025": {
+"h": 1173,
+"key": "634028:1796653053",
+"w": 2000
+},
+"img/maps/Mexico/mexico_climographs": {
+"h": 1562,
+"key": "561253:1796649353",
+"w": 2000
+},
+"img/maps/Mexico/mexico_corn_crop_calendar": {
+"h": 514,
+"key": "226823:1796649353",
+"w": 2000
+},
+"img/maps/Mexico/mexico_corn_total_municipalities_2022": {
+"h": 1547,
+"key": "1066559:1796653197",
+"w": 2000
+},
+"img/maps/Mexico/mexico_corn_white_municipalities_2022": {
+"h": 1547,
+"key": "1062759:1796653197",
+"w": 2000
+},
+"img/maps/Mexico/mexico_corn_yellow_municipalities_2022": {
+"h": 1547,
+"key": "1010412:1796653198",
+"w": 2000
+},
+"img/maps/Mexico/mexico_weather_stations": {
+"h": 1597,
+"key": "421897:1796649354",
+"w": 2000
+},
+"img/maps/North_Africa/algeria_wheat_wilayas_2018-19": {
+"h": 1337,
+"key": "710031:1796653198",
+"w": 2000
+},
+"img/maps/North_Africa/morocco_wheat_regions_2020-21": {
+"h": 2000,
+"key": "476344:1796653199",
+"w": 1905
+},
+"img/maps/North_Africa/north_africa_climographs_1": {
+"h": 2000,
+"key": "844298:1796649354",
+"w": 1859
+},
+"img/maps/North_Africa/north_africa_climographs_2": {
+"h": 1699,
+"key": "664221:1796649354",
+"w": 2000
+},
+"img/maps/North_Africa/north_africa_weather_stations": {
+"h": 1597,
+"key": "569547:1796649354",
+"w": 2000
+},
+"img/maps/North_Africa/north_africa_wheat_crop_calendar": {
+"h": 702,
+"key": "248280:1796649354",
+"w": 2000
+},
+"img/maps/North_Africa/north_africa_wheat_overview": {
+"h": 1324,
+"key": "659032:1796653199",
+"w": 2000
+},
+"img/maps/North_Africa/tunisia_wheat_governorates_2011": {
+"h": 2000,
+"key": "510549:1796649354",
+"w": 1909
+},
+"img/maps/North_Africa/tunisia_wheat_governorates_2020": {
+"h": 2000,
+"key": "498734:1796653199",
+"w": 1750
+},
+"img/maps/Paraguay/paraguay_climographs": {
+"h": 1331,
+"key": "431569:1796649354",
+"w": 2000
+},
+"img/maps/Paraguay/paraguay_corn_2nd_crop_departments_2025": {
+"h": 1800,
+"key": "301806:1796649354",
+"w": 1600
+},
+"img/maps/Paraguay/paraguay_soybean_crop_calendar": {
+"h": 514,
+"key": "194619:1796649355",
+"w": 2000
+},
+"img/maps/Paraguay/paraguay_soybeans_departments_2025-26": {
+"h": 1800,
+"key": "283931:1796653200",
+"w": 1600
+},
+"img/maps/Paraguay/paraguay_weather_stations": {
+"h": 1462,
+"key": "293524:1796649355",
+"w": 2000
+},
+"img/maps/Russia/russia_climographs_1": {
+"h": 2000,
+"key": "997087:1796649355",
+"w": 1607
+},
+"img/maps/Russia/russia_climographs_2": {
+"h": 2000,
+"key": "882802:1796649355",
+"w": 1831
+},
+"img/maps/Russia/russia_corn_crop_calendar": {
+"h": 609,
+"key": "236596:1796649355",
+"w": 2000
+},
+"img/maps/Russia/russia_corn_regions_2023": {
+"h": 2000,
+"key": "826438:1796653200",
+"w": 1975
+},
+"img/maps/Russia/russia_spring_wheat_regions_2023": {
+"h": 1657,
+"key": "901895:1796653200",
+"w": 2000
+},
+"img/maps/Russia/russia_weather_stations": {
+"h": 1200,
+"key": "724489:1796649355",
+"w": 2000
+},
+"img/maps/Russia/russia_wheat_crop_calendar": {
+"h": 797,
+"key": "304277:1796649355",
+"w": 2000
+},
+"img/maps/Russia/russia_wheat_regions_2023": {
+"h": 1657,
+"key": "926147:1796653201",
+"w": 2000
+},
+"img/maps/Russia/russia_winter_wheat_regions_2023": {
+"h": 1657,
+"key": "882391:1796653201",
+"w": 2000
+},
+"img/maps/South_Africa/south_africa_climographs": {
+"h": 1562,
+"key": "560268:1796649356",
+"w": 2000
+},
+"img/maps/South_Africa/south_africa_corn_crop_calendar": {
+"h": 514,
+"key": "222148:1796649356",
+"w": 2000
+},
+"img/maps/South_Africa/south_africa_maize_total_provinces_2026": {
+"h": 1936,
+"key": "477354:1796653202",
+"w": 2000
+},
+"img/maps/South_Africa/south_africa_maize_white_provinces_2026": {
+"h": 1936,
+"key": "459073:1796653202",
+"w": 2000
+},
+"img/maps/South_Africa/south_africa_maize_yellow_provinces_2026": {
+"h": 1936,
+"key": "474659:1796653202",
+"w": 2000
+},
+"img/maps/South_Africa/south_africa_weather_stations": {
+"h": 1462,
+"key": "343123:1796649356",
+"w": 2000
+},
+"img/maps/South_America/south_america_corn_area_5_countries": {
+"h": 2000,
+"key": "1024910:1796653203",
+"w": 1565
+},
+"img/maps/South_America/south_america_soybeans_area_5_countries": {
+"h": 2000,
+"key": "922946:1796653203",
+"w": 1565
+},
+"img/maps/Southeast_Asia/malaysia_indonesia_oil_palm_2025_2023": {
+"h": 1200,
+"key": "1216453:1796653052",
+"w": 2000
+},
+"img/maps/Ukraine/ukraine_climographs_1": {
+"h": 2000,
+"key": "961105:1796649356",
+"w": 1724
+},
+"img/maps/Ukraine/ukraine_climographs_2": {
+"h": 700,
+"key": "249436:1796649356",
+"w": 2000
+},
+"img/maps/Ukraine/ukraine_corn_crop_calendar": {
+"h": 514,
+"key": "214508:1796649356",
+"w": 2000
+},
+"img/maps/Ukraine/ukraine_corn_oblasts_2025": {
+"h": 1625,
+"key": "693638:1796653203",
+"w": 2000
+},
+"img/maps/Ukraine/ukraine_weather_stations": {
+"h": 1462,
+"key": "505830:1796649356",
+"w": 2000
+},
+"img/maps/Ukraine/ukraine_wheat_crop_calendar": {
+"h": 606,
+"key": "240011:1796649356",
+"w": 2000
+},
+"img/maps/Ukraine/ukraine_wheat_oblasts_2025": {
+"h": 1625,
+"key": "725106:1796653204",
+"w": 2000
+},
+"img/maps/United_Kingdom/united_kingdom_climographs_1": {
+"h": 2000,
+"key": "849907:1796649357",
+"w": 1859
+},
+"img/maps/United_Kingdom/united_kingdom_climographs_2": {
+"h": 1562,
+"key": "554834:1796649357",
+"w": 2000
+},
+"img/maps/United_Kingdom/united_kingdom_weather_stations": {
+"h": 2000,
+"key": "838516:1796649357",
+"w": 1920
+},
+"img/maps/United_Kingdom/united_kingdom_wheat_2025": {
+"h": 2000,
+"key": "867489:1796653204",
+"w": 1538
+},
+"img/maps/United_Kingdom/united_kingdom_wheat_crop_calendar": {
+"h": 606,
+"key": "258702:1796649357",
+"w": 2000
+},
+"img/maps/United_States/united_states_all_crops_crop_calendar": {
+"h": 1820,
+"key": "589332:1796649357",
+"w": 2000
+},
+"img/maps/United_States/united_states_all_wheat_counties_2025": {
+"h": 1516,
+"key": "1677901:1796653707",
+"w": 2000
+},
+"img/maps/United_States/united_states_climographs_1": {
+"h": 2000,
+"key": "1021090:1796649357",
+"w": 1607
+},
+"img/maps/United_States/united_states_climographs_2": {
+"h": 2000,
+"key": "1004017:1796649357",
+"w": 1607
+},
+"img/maps/United_States/united_states_climographs_3": {
+"h": 2000,
+"key": "988666:1796649357",
+"w": 1607
+},
+"img/maps/United_States/united_states_climographs_4": {
+"h": 700,
+"key": "252448:1796649357",
+"w": 2000
+},
+"img/maps/United_States/united_states_corn_counties_2025": {
+"h": 1516,
+"key": "1696390:1796653707",
+"w": 2000
+},
+"img/maps/United_States/united_states_corn_crop_calendar": {
+"h": 757,
+"key": "272445:1796649357",
+"w": 2000
+},
+"img/maps/United_States/united_states_durum_wheat_counties_2025": {
+"h": 1516,
+"key": "1216879:1796653708",
+"w": 2000
+},
+"img/maps/United_States/united_states_durum_wheat_crop_calendar": {
+"h": 491,
+"key": "217238:1796649358",
+"w": 2000
+},
+"img/maps/United_States/united_states_soybean_crop_calendar": {
+"h": 669,
+"key": "267135:1796649358",
+"w": 2000
+},
+"img/maps/United_States/united_states_soybeans_counties_2025": {
+"h": 1516,
+"key": "1570758:1796653708",
+"w": 2000
+},
+"img/maps/United_States/united_states_spring_wheat_counties_2025": {
+"h": 1266,
+"key": "886400:1796653708",
+"w": 2000
+},
+"img/maps/United_States/united_states_spring_wheat_crop_calendar": {
+"h": 491,
+"key": "226687:1796649358",
+"w": 2000
+},
+"img/maps/United_States/united_states_weather_stations": {
+"h": 1188,
+"key": "783456:1796649358",
+"w": 2000
+},
+"img/maps/United_States/united_states_winter_wheat_counties_2025": {
+"h": 1516,
+"key": "1651428:1796653709",
+"w": 2000
+},
+"img/maps/United_States/united_states_winter_wheat_crop_calendar": {
+"h": 669,
+"key": "282249:1796649358",
+"w": 2000
+},
+"img/maps/Uruguay/uruguay_soybeans_departments_2025-26": {
+"h": 1800,
+"key": "447259:1796649358",
+"w": 1600
+},
+"img/soil/2026-12-05/australia": {
+"h": 1247,
+"key": "344979:1796654008",
+"w": 2000
+},
+"img/soil/2026-12-05/china": {
+"h": 1699,
+"key": "674392:1796654008",
+"w": 2000
+},
+"img/soil/2026-12-05/europe_black_sea": {
+"h": 1386,
+"key": "1745498:1796654008",
+"w": 2000
+},
+"img/soil/2026-12-05/global": {
+"h": 1094,
+"key": "983705:1796654008",
+"w": 2000
+},
+"img/soil/2026-12-05/india": {
+"h": 2000,
+"key": "550091:1796654008",
+"w": 1747
+},
+"img/soil/2026-12-05/north_africa": {
+"h": 1303,
+"key": "562674:1796654008",
+"w": 2000
+},
+"img/soil/2026-12-05/north_america": {
+"h": 1286,
+"key": "638177:1796654008",
+"w": 2000
+},
+"img/soil/2026-12-05/russia_kazakhstan": {
+"h": 999,
+"key": "704315:1796654008",
+"w": 2000
+},
+"img/soil/2026-12-05/south_africa": {
+"h": 1574,
+"key": "422915:1796654008",
+"w": 2000
+},
+"img/soil/2026-12-05/south_america": {
+"h": 2000,
+"key": "652900:1796654009",
+"w": 1873
+},
+"img/soil/2026-12-06/australia": {
+"h": 1247,
+"key": "343618:1796733639",
+"w": 2000
+},
+"img/soil/2026-12-06/china": {
+"h": 1699,
+"key": "672559:1796733639",
+"w": 2000
+},
+"img/soil/2026-12-06/europe_black_sea": {
+"h": 1386,
+"key": "1745733:1796733639",
+"w": 2000
+},
+"img/soil/2026-12-06/global": {
+"h": 1094,
+"key": "983164:1796733639",
+"w": 2000
+},
+"img/soil/2026-12-06/india": {
+"h": 2000,
+"key": "550518:1796733639",
+"w": 1747
+},
+"img/soil/2026-12-06/north_africa": {
+"h": 1303,
+"key": "562600:1796733639",
+"w": 2000
+},
+"img/soil/2026-12-06/north_america": {
+"h": 1286,
+"key": "639436:1796733639",
+"w": 2000
+},
+"img/soil/2026-12-06/russia_kazakhstan": {
+"h": 999,
+"key": "704204:1796733639",
+"w": 2000
+},
+"img/soil/2026-12-06/south_africa": {
+"h": 1574,
+"key": "421681:1796733639",
+"w": 2000
+},
+"img/soil/2026-12-06/south_america": {
+"h": 2000,
+"key": "652496:1796733639",
+"w": 1873
+},
+"img/soil/2026-12-07/australia": {
+"h": 1247,
+"key": "343607:1796754994",
+"w": 2000
+},
+"img/soil/2026-12-07/china": {
+"h": 1699,
+"key": "673510:1796754994",
+"w": 2000
+},
+"img/soil/2026-12-07/europe_black_sea": {
+"h": 1386,
+"key": "1745059:1796754994",
+"w": 2000
+},
+"img/soil/2026-12-07/global": {
+"h": 1094,
+"key": "983370:1796754994",
+"w": 2000
+},
+"img/soil/2026-12-07/india": {
+"h": 2000,
+"key": "549281:1796754994",
+"w": 1747
+},
+"img/soil/2026-12-07/north_africa": {
+"h": 1303,
+"key": "561893:1796754994",
+"w": 2000
+},
+"img/soil/2026-12-07/north_america": {
+"h": 1286,
+"key": "637053:1796754995",
+"w": 2000
+},
+"img/soil/2026-12-07/russia_kazakhstan": {
+"h": 999,
+"key": "702868:1796754995",
+"w": 2000
+},
+"img/soil/2026-12-07/south_africa": {
+"h": 1574,
+"key": "421708:1796754995",
+"w": 2000
+},
+"img/soil/2026-12-07/south_america": {
+"h": 2000,
+"key": "652541:1796754995",
+"w": 1873
+},
+"img/soil/2026-12-08/australia": {
+"h": 1247,
+"key": "343106:1796841479",
+"w": 2000
+},
+"img/soil/2026-12-08/china": {
+"h": 1699,
+"key": "672696:1796841479",
+"w": 2000
+},
+"img/soil/2026-12-08/europe_black_sea": {
+"h": 1386,
+"key": "1745725:1796841479",
+"w": 2000
+},
+"img/soil/2026-12-08/global": {
+"h": 1094,
+"key": "983354:1796841479",
+"w": 2000
+},
+"img/soil/2026-12-08/india": {
+"h": 2000,
+"key": "550795:1796841479",
+"w": 1747
+},
+"img/soil/2026-12-08/north_africa": {
+"h": 1303,
+"key": "563407:1796841479",
+"w": 2000
+},
+"img/soil/2026-12-08/north_america": {
+"h": 1286,
+"key": "640430:1796841479",
+"w": 2000
+},
+"img/soil/2026-12-08/russia_kazakhstan": {
+"h": 999,
+"key": "703528:1796841479",
+"w": 2000
+},
+"img/soil/2026-12-08/south_africa": {
+"h": 1574,
+"key": "421544:1796841479",
+"w": 2000
+},
+"img/soil/2026-12-08/south_america": {
+"h": 2000,
+"key": "652388:1796841480",
+"w": 1873
+},
+"img/soil/2026-12-09/australia": {
+"h": 1247,
+"key": "344632:1796927832",
+"w": 2000
+},
+"img/soil/2026-12-09/china": {
+"h": 1699,
+"key": "673714:1796927832",
+"w": 2000
+},
+"img/soil/2026-12-09/europe_black_sea": {
+"h": 1386,
+"key": "1745002:1796927832",
+"w": 2000
+},
+"img/soil/2026-12-09/global": {
+"h": 1094,
+"key": "984020:1796927832",
+"w": 2000
+},
+"img/soil/2026-12-09/india": {
+"h": 2000,
+"key": "548943:1796927832",
+"w": 1747
+},
+"img/soil/2026-12-09/north_africa": {
+"h": 1303,
+"key": "561916:1796927832",
+"w": 2000
+},
+"img/soil/2026-12-09/north_america": {
+"h": 1286,
+"key": "638923:1796927832",
+"w": 2000
+},
+"img/soil/2026-12-09/russia_kazakhstan": {
+"h": 999,
+"key": "703386:1796927832",
+"w": 2000
+},
+"img/soil/2026-12-09/south_africa": {
+"h": 1574,
+"key": "422057:1796927832",
+"w": 2000
+},
+"img/soil/2026-12-09/south_america": {
+"h": 2000,
+"key": "654123:1796927832",
+"w": 1873
+},
+"img/soil/2026-12-10/australia": {
+"h": 1247,
+"key": "344608:1797014188",
+"w": 2000
+},
+"img/soil/2026-12-10/china": {
+"h": 1699,
+"key": "673772:1797014188",
+"w": 2000
+},
+"img/soil/2026-12-10/europe_black_sea": {
+"h": 1386,
+"key": "1744189:1797014188",
+"w": 2000
+},
+"img/soil/2026-12-10/global": {
+"h": 1094,
+"key": "983896:1797014188",
+"w": 2000
+},
+"img/soil/2026-12-10/india": {
+"h": 2000,
+"key": "549347:1797014189",
+"w": 1747
+},
+"img/soil/2026-12-10/north_africa": {
+"h": 1303,
+"key": "562876:1797014189",
+"w": 2000
+},
+"img/soil/2026-12-10/north_america": {
+"h": 1286,
+"key": "639418:1797014189",
+"w": 2000
+},
+"img/soil/2026-12-10/russia_kazakhstan": {
+"h": 999,
+"key": "702878:1797014189",
+"w": 2000
+},
+"img/soil/2026-12-10/south_africa": {
+"h": 1574,
+"key": "422033:1797014189",
+"w": 2000
+},
+"img/soil/2026-12-10/south_america": {
+"h": 2000,
+"key": "652381:1797014189",
+"w": 1873
+},
+"img/soil/2026-12-11/australia": {
+"h": 1247,
+"key": "343880:1797100591",
+"w": 2000
+},
+"img/soil/2026-12-11/china": {
+"h": 1699,
+"key": "673271:1797100591",
+"w": 2000
+},
+"img/soil/2026-12-11/europe_black_sea": {
+"h": 1386,
+"key": "1744782:1797100591",
+"w": 2000
+},
+"img/soil/2026-12-11/global": {
+"h": 1094,
+"key": "984178:1797100591",
+"w": 2000
+},
+"img/soil/2026-12-11/india": {
+"h": 2000,
+"key": "549468:1797100591",
+"w": 1747
+},
+"img/soil/2026-12-11/north_africa": {
+"h": 1303,
+"key": "562280:1797100591",
+"w": 2000
+},
+"img/soil/2026-12-11/north_america": {
+"h": 1286,
+"key": "637206:1797100591",
+"w": 2000
+},
+"img/soil/2026-12-11/russia_kazakhstan": {
+"h": 999,
+"key": "703476:1797100591",
+"w": 2000
+},
+"img/soil/2026-12-11/south_africa": {
+"h": 1574,
+"key": "421978:1797100591",
+"w": 2000
+},
+"img/soil/2026-12-11/south_america": {
+"h": 2000,
+"key": "653546:1797100591",
+"w": 1873
+},
+"img/soil/2026-12-12/australia": {
+"h": 1247,
+"key": "343831:1797187178",
+"w": 2000
+},
+"img/soil/2026-12-12/china": {
+"h": 1699,
+"key": "673378:1797187178",
+"w": 2000
+},
+"img/soil/2026-12-12/europe_black_sea": {
+"h": 1386,
+"key": "1746104:1797187178",
+"w": 2000
+},
+"img/soil/2026-12-12/global": {
+"h": 1094,
+"key": "983645:1797187178",
+"w": 2000
+},
+"img/soil/2026-12-12/india": {
+"h": 2000,
+"key": "550463:1797187178",
+"w": 1747
+},
+"img/soil/2026-12-12/north_africa": {
+"h": 1303,
+"key": "563781:1797187178",
+"w": 2000
+},
+"img/soil/2026-12-12/north_america": {
+"h": 1286,
+"key": "640138:1797187178",
+"w": 2000
+},
+"img/soil/2026-12-12/russia_kazakhstan": {
+"h": 999,
+"key": "704403:1797187178",
+"w": 2000
+},
+"img/soil/2026-12-12/south_africa": {
+"h": 1574,
+"key": "421769:1797187178",
+"w": 2000
+},
+"img/soil/2026-12-12/south_america": {
+"h": 2000,
+"key": "654299:1797187178",
+"w": 1873
+},
+"img/watch/2026-12-06/corn": {
+"h": 1094,
+"key": "879105:1796753292",
+"w": 2000
+},
+"img/watch/2026-12-06/oil_palm": {
+"h": 1090,
+"key": "658208:1796753293",
+"w": 2000
+},
+"img/watch/2026-12-06/soybeans": {
+"h": 1094,
+"key": "865538:1796753293",
+"w": 2000
+},
+"img/watch/2026-12-06/wheat": {
+"h": 1094,
+"key": "897441:1796753292",
+"w": 2000
+},
+"img/watch/2026-12-07/corn": {
+"h": 1094,
+"key": "879803:1796755085",
+"w": 2000
+},
+"img/watch/2026-12-07/oil_palm": {
+"h": 1090,
+"key": "659859:1796755086",
+"w": 2000
+},
+"img/watch/2026-12-07/soybeans": {
+"h": 1094,
+"key": "865704:1796755086",
+"w": 2000
+},
+"img/watch/2026-12-07/wheat": {
+"h": 1094,
+"key": "897794:1796755079",
+"w": 2000
+},
+"img/watch/2026-12-08/corn": {
+"h": 1094,
+"key": "880353:1796841559",
+"w": 2000
+},
+"img/watch/2026-12-08/oil_palm": {
+"h": 1090,
+"key": "659476:1796841566",
+"w": 2000
+},
+"img/watch/2026-12-08/soybeans": {
+"h": 1094,
+"key": "866630:1796841566",
+"w": 2000
+},
+"img/watch/2026-12-08/wheat": {
+"h": 1094,
+"key": "898258:1796841557",
+"w": 2000
+},
+"img/watch/2026-12-09/corn": {
+"h": 1094,
+"key": "879680:1796927894",
+"w": 2000
+},
+"img/watch/2026-12-09/oil_palm": {
+"h": 1090,
+"key": "659059:1796927898",
+"w": 2000
+},
+"img/watch/2026-12-09/soybeans": {
+"h": 1094,
+"key": "866300:1796927895",
+"w": 2000
+},
+"img/watch/2026-12-09/wheat": {
+"h": 1094,
+"key": "897903:1796927892",
+"w": 2000
+},
+"img/watch/2026-12-10/corn": {
+"h": 1094,
+"key": "880568:1797014245",
+"w": 2000
+},
+"img/watch/2026-12-10/oil_palm": {
+"h": 1090,
+"key": "660262:1797014249",
+"w": 2000
+},
+"img/watch/2026-12-10/soybeans": {
+"h": 1094,
+"key": "867697:1797014246",
+"w": 2000
+},
+"img/watch/2026-12-10/wheat": {
+"h": 1094,
+"key": "898636:1797014243",
+"w": 2000
+},
+"img/watch/2026-12-11/corn": {
+"h": 1094,
+"key": "879899:1797100659",
+"w": 2000
+},
+"img/watch/2026-12-11/oil_palm": {
+"h": 1090,
+"key": "659629:1797100664",
+"w": 2000
+},
+"img/watch/2026-12-11/soybeans": {
+"h": 1094,
+"key": "867207:1797100661",
+"w": 2000
+},
+"img/watch/2026-12-11/wheat": {
+"h": 1094,
+"key": "898324:1797100657",
+"w": 2000
+},
+"img/watch/2026-12-12/corn": {
+"h": 1094,
+"key": "879947:1797187243",
+"w": 2000
+},
+"img/watch/2026-12-12/oil_palm": {
+"h": 1090,
+"key": "660253:1797187247",
+"w": 2000
+},
+"img/watch/2026-12-12/soybeans": {
+"h": 1094,
+"key": "866430:1797187244",
+"w": 2000
+},
+"img/watch/2026-12-12/wheat": {
+"h": 1094,
+"key": "897779:1797187241",
+"w": 2000
+}
+}
