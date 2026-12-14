@@ -9,3 +9,9 @@ Tabs: Crop Moisture Watch, Soil Moisture, Daily Weather, Crop Area Maps, Crop Ca
 
 - `scripts/build_dashboard.py` – converts PNGs to WebP (max 2000 px, plus 520 px thumbnails), writes `site/data/manifest.json` and report HTML. Only changed images are re-encoded (`site/data/cache.json`).
 - Daily Weather maps: put each day's PNGs in `/mnt/project-files/dashboard-weather/YYYY-MM-DD/` (name containing precip/pct, tmax or tmin).
+
+## Daily Weather maps (from Chris's PC)
+`python scripts/publish_weather.py` runs on Chris's PC (reads `X:\Weather_data\maps`, which cloud sessions can't reach), writes `site/img/weather/` + `site/data/weather.json` (newest 7 dates), and pushes. The cloud build never touches `img/weather`.
+
+## Repo size
+Daily images add history. If the repo grows past ~1 GB, squash history to one commit (orphan branch, force-push main); Cloudflare only needs the latest tree.

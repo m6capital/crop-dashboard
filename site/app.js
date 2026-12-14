@@ -8,12 +8,12 @@
     'South America': ['Argentina','Brazil','Paraguay','Uruguay','Bolivia'], 'Southeast Asia': ['Malaysia','Indonesia']};
   const CROP_WORD = {wheat: 'Wheat', corn: 'Corn', soybeans: 'Soybeans', oil_palm: 'Oil palm'};
   const TAB_FILTERS = {
-    watch: ['crop','country','date'], soil: ['country','date'], weather: ['date','var'],
+    watch: ['crop','country','date'], soil: ['country','date'], weather: ['date','region','window','var'],
     area: ['crop','country'], calendar: ['crop','country'], climate: ['country','kind'],
   };
   const $ = s => document.querySelector(s);
   const main = $('#main');
-  let M = null, state = {tab: 'watch', crop: '', country: '', date: '', kind: '', var: ''}, gallery = [];
+  let M = null, state = {tab: 'watch', crop: '', country: '', date: '', kind: '', var: '', region: '', window: '15'}, gallery = [];
 
   const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
   const names = c => ALIAS[c] || [c];
@@ -106,16 +106,26 @@
   }
 
   function renderWeather() {
-    const ds = Object.keys(M.weather || {});
+    const W = M.wx;
+    const ds = W ? Object.keys(W.dates).filter(d => W.dates[d].length) : [];
     if (!ds.length) {
       $('#date-wrap').hidden = true;
-      main.innerHTML = '<div class="empty">Daily precipitation and temperature maps from the Daily Weather project will appear here once they are linked.</div>';
+      main.innerHTML = '<div class="empty">Daily precipitation and temperature maps from the Daily Weather project will appear here once they are published.</div>';
       return;
     }
     setupDate(ds);
-    let items = M.weather[state.date] || [];
-    if (state.var) items = items.filter(it => it.var === state.var);
-    main.innerHTML = '<p class="note" style="margin-top:0">Precipitation as % of the 1991-2020 normal; temperatures as departures from normal in °F.</p>' + grid(items);
+    let items = W.dates[state.date] || [];
+    items = items.filter(it => String(it.window) === String(state.window || 15)
+      && (!state.var || it.var === state.var) && (!state.region || it.region === state.region));
+    const order = Object.keys(W.regions);
+    const vo = {precip: 0, tmax: 1, tmin: 2};
+    items.sort((a, b) => (order.indexOf(a.region) - order.indexOf(b.region)) || (vo[a.var] - vo[b.var]));
+    let h = `<p class="note" style="margin-top:0">Station observations (NOAA GHCN-Daily) over crop areas. Precipitation as % of the 1991-2020 normal; Tmax and Tmin as departures from normal in °F. Data through ${fmtDate(state.date)}.</p>`;
+    h += grid(items);
+    if (W.stations && W.stations.length && !state.var) {
+      h += '<h2 class="sec">Weather stations reporting</h2>' + grid(W.stations.filter(s => !state.region || s.title.toLowerCase().startsWith((W.regions[state.region] || '').toLowerCase())));
+    }
+    main.innerHTML = h;
   }
 
   function staticFilter(kinds) {
@@ -150,6 +160,9 @@
     $('#date-wrap').hidden = !f.includes('date');
     $('#kind-wrap').hidden = !f.includes('kind');
     $('#var-wrap').hidden = !f.includes('var');
+    $('#region-wrap').hidden = !f.includes('region');
+    $('#window-wrap').hidden = !f.includes('window');
+    $('#f-region').value = state.region; $('#f-window').value = state.window || '15';
     $('#f-crop').value = state.crop; $('#f-country').value = state.country; $('#f-kind').value = state.kind; $('#f-var').value = state.var;
     Promise.resolve(R[state.tab]()).then(writeHash);
   }
@@ -171,13 +184,17 @@
 
   /* ---------- wiring ---------- */
   document.querySelectorAll('#tabs button').forEach(b => b.onclick = () => { state.tab = b.dataset.tab; render(); });
-  [['#f-crop','crop'],['#f-country','country'],['#f-date','date'],['#f-kind','kind'],['#f-var','var']].forEach(([s, k]) =>
+  [['#f-crop','crop'],['#f-country','country'],['#f-date','date'],['#f-kind','kind'],['#f-var','var'],['#f-region','region'],['#f-window','window']].forEach(([s, k]) =>
     $(s).onchange = e => { state[k] = e.target.value; render(); });
 
-  fetch('data/manifest.json', {cache: 'no-cache'}).then(r => r.json()).then(m => {
-    M = m;
-    $('#updated').textContent = 'Last updated ' + m.updated_utc;
+  Promise.all([
+    fetch('data/manifest.json', {cache: 'no-cache'}).then(r => r.json()),
+    fetch('data/weather.json', {cache: 'no-cache'}).then(r => r.ok ? r.json() : null).catch(() => null),
+  ]).then(([m, wx]) => {
+    M = m; M.wx = wx;
+    $('#updated').textContent = 'Last updated ' + m.updated_utc + (wx ? ' (weather ' + wx.updated_utc + ')' : '');
     $('#f-country').innerHTML = '<option value="">All</option>' + m.order.map(c => `<option>${esc(c)}</option>`).join('');
+    $('#f-region').innerHTML = '<option value="">All regions</option>' + (wx ? Object.entries(wx.regions).map(([k, v]) => `<option value="${k}">${esc(v)}</option>`).join('') : '');
     readHash();
     if (!R[state.tab]) state.tab = 'watch';
     render();

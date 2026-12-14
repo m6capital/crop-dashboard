@@ -264,7 +264,10 @@ def build_weather(enc, wx, keep):
 
 def prune(site, used):
     for p in (site / 'img').rglob('*.webp'):
-        if str(p.relative_to(site)) not in used:
+        rel = str(p.relative_to(site))
+        if rel.startswith('img/weather/'):  # published from Chris's PC by publish_weather.py
+            continue
+        if rel not in used:
             p.unlink()
     for p in sorted((site / 'img').rglob('*'), reverse=True):
         if p.is_dir() and not any(p.iterdir()):
@@ -290,13 +293,12 @@ def main():
         'static': build_static(enc, a.stamped),
         'soil': build_soil(enc, Path(a.sm), a.keep_days),
         'watch': build_watch(enc, Path(a.sm), site, a.keep_days, a.keep_pdf_days),
-        'weather': build_weather(enc, a.wx, a.keep_days),
     }
     (site / 'data' / 'manifest.json').write_text(json.dumps(man, indent=1))
     enc.save()
     prune(site, enc.used)
     print(f"static {len(man['static'])}, soil days {len(man['soil'])}, watch days {len(man['watch'])}, "
-          f"weather days {len(man['weather'])}, re-encoded {enc.n_new}")
+          f"re-encoded {enc.n_new}")
 
 
 if __name__ == '__main__':
