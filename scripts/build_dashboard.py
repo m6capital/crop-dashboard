@@ -16,6 +16,7 @@ from PIL import Image
 
 Image.MAX_IMAGE_PIXELS = None
 PF = Path('/mnt/project-files')
+FC = PF / 'forecast-concerns'
 
 # --------------------------------------------------------------------------- labels
 COUNTRY_LABEL = {
@@ -173,7 +174,7 @@ def build_soil(enc, sm, keep):
 def md_to_html(md_text, img_map):
     import markdown
     def img(m):
-        p = Path(m.group(1).strip())
+        p = Path(m.group(1).split('|')[0].strip())
         r = img_map.get(p.name)
         if not r:
             return ''
@@ -187,7 +188,9 @@ def build_watch(enc, sm, site, keep, keep_pdf):
     cw = sm / 'crop_watch'
     maps = list((cw / 'maps').glob('*_growing_now_soil_moisture_*.png'))
     dates = recent_dates(maps, keep)
-    reports = {DATE_RE.findall(p.name)[-1]: p for p in (cw / 'report').glob('crop_moisture_watch_*_data_*.md')}
+    reports = {}
+    for p in sorted((cw / 'report').glob('crop_moisture_watch_*_data_*.md')):  # later run date wins
+        reports[DATE_RE.findall(p.name)[-1]] = p
     out = {}
     rep_dir = site / 'reports'
     rep_dir.mkdir(parents=True, exist_ok=True)
@@ -210,6 +213,16 @@ def build_watch(enc, sm, site, keep, keep_pdf):
         entry = {'maps': lst}
         md = reports.get(d)
         if md:
+            for ref in re.findall(r'\[\[IMG ([^\]]+)\]\]', md.read_text(encoding='utf-8')):
+                rp = Path(ref.split('|')[0].strip())
+                if rp.name in img_map:
+                    continue
+                cands = [rp, cw / 'maps' / rp.name, FC / 'maps' / rp.name]
+                src = next((c for c in cands if c.exists()), None)
+                if src:
+                    it = item(enc, src, f'img/watch/{d}/{rp.stem}', crop='', title=rp.stem.replace('_', ' ').capitalize())
+                    lst.append(it)
+                    img_map[rp.name] = it
             html = md_to_html(md.read_text(encoding='utf-8'), img_map)
             # make image links relative to site root
             hf = rep_dir / f'crop_moisture_watch_data_{d}.html'
