@@ -201,6 +201,12 @@ def build_watch(enc, sm, site, keep, keep_pdf):
                           title=f'{CROP_LABEL[crop]} growing now: soil moisture vs normal, {d}')
                 lst.append(it)
                 img_map[p.name] = it
+        tp = cw / 'maps' / f'top_concerns_map_{d}.png'
+        if tp.exists():
+            it = item(enc, tp, f'img/watch/{d}/top_concerns', crop='',
+                      title=f'Top concerns: crops growing now, soil moisture {d}')
+            lst.insert(0, it)
+            img_map[tp.name] = it
         entry = {'maps': lst}
         md = reports.get(d)
         if md:
