@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-17 13:27 UTC",
+ "updated_utc": "2026-12-17 16:31 UTC",
  "order": [
   "Global",
   "United States",
@@ -8238,6 +8238,14 @@
      "h": 1090,
      "crop": "oil_palm",
      "title": "Oil palm growing now: soil moisture vs normal, 2026-12-15"
+    },
+    {
+     "src": "img/watch/2026-12-15/top_concerns_in_10_days_map_2026-12-17.webp",
+     "thumb": "img/watch/2026-12-15/top_concerns_in_10_days_map_2026-12-17.thumb.webp",
+     "w": 2000,
+     "h": 1102,
+     "crop": "",
+     "title": "Top concerns in 10 days map 2026-12-17"
     }
    ],
    "report_html": "reports/crop_moisture_watch_data_2026-12-15.html",
