@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-16 22:34 UTC",
+ "updated_utc": "2026-12-17 13:27 UTC",
  "order": [
   "Global",
   "United States",
@@ -8200,6 +8200,14 @@
   "2026-12-15": {
    "maps": [
     {
+     "src": "img/watch/2026-12-15/top_concerns.webp",
+     "thumb": "img/watch/2026-12-15/top_concerns.thumb.webp",
+     "w": 2000,
+     "h": 1102,
+     "crop": "",
+     "title": "Top concerns: crops growing now, soil moisture 2026-12-15"
+    },
+    {
      "src": "img/watch/2026-12-15/wheat.webp",
      "thumb": "img/watch/2026-12-15/wheat.thumb.webp",
      "w": 2000,
@@ -8233,8 +8241,8 @@
     }
    ],
    "report_html": "reports/crop_moisture_watch_data_2026-12-15.html",
-   "title": "Crop Moisture Watch Dec 16, using soil moisture data from Dec 15",
-   "pdf": "reports/crop_moisture_watch_2026-12-16_data_2026-12-15.pdf",
+   "title": "Crop Moisture Watch Dec 17, using soil moisture data from Dec 15",
+   "pdf": "reports/crop_moisture_watch_2026-12-17_data_2026-12-15.pdf",
    "countries": [
     {
      "crop": "corn",
