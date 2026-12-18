@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-17 15:49 UTC",
+ "updated_utc": "2026-12-18 15:48 UTC",
  "regions": {
   "global": "World",
   "north_america": "North America",
@@ -19,1448 +19,6 @@
   "southeast_asia": "Southeast Asia"
  },
  "dates": {
-  "2026-12-10": [
-   {
-    "src": "img/weather/2026-12-10/argentina_15day_precip_pct.webp",
-    "thumb": "img/weather/2026-12-10/argentina_15day_precip_pct.thumb.webp",
-    "w": 1600,
-    "h": 1246,
-    "region": "argentina",
-    "window": 15,
-    "var": "precip",
-    "title": "Argentina: Precipitation, % of normal, last 15 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/argentina_15day_tmax_anom.webp",
-    "thumb": "img/weather/2026-12-10/argentina_15day_tmax_anom.thumb.webp",
-    "w": 1600,
-    "h": 1250,
-    "region": "argentina",
-    "window": 15,
-    "var": "tmax",
-    "title": "Argentina: Max temperature vs normal (\u00b0F), last 15 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/argentina_15day_tmin_anom.webp",
-    "thumb": "img/weather/2026-12-10/argentina_15day_tmin_anom.thumb.webp",
-    "w": 1600,
-    "h": 1250,
-    "region": "argentina",
-    "window": 15,
-    "var": "tmin",
-    "title": "Argentina: Min temperature vs normal (\u00b0F), last 15 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/argentina_30day_precip_pct.webp",
-    "thumb": "img/weather/2026-12-10/argentina_30day_precip_pct.thumb.webp",
-    "w": 1600,
-    "h": 1246,
-    "region": "argentina",
-    "window": 30,
-    "var": "precip",
-    "title": "Argentina: Precipitation, % of normal, last 30 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/argentina_30day_tmax_anom.webp",
-    "thumb": "img/weather/2026-12-10/argentina_30day_tmax_anom.thumb.webp",
-    "w": 1600,
-    "h": 1250,
-    "region": "argentina",
-    "window": 30,
-    "var": "tmax",
-    "title": "Argentina: Max temperature vs normal (\u00b0F), last 30 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/argentina_30day_tmin_anom.webp",
-    "thumb": "img/weather/2026-12-10/argentina_30day_tmin_anom.thumb.webp",
-    "w": 1600,
-    "h": 1250,
-    "region": "argentina",
-    "window": 30,
-    "var": "tmin",
-    "title": "Argentina: Min temperature vs normal (\u00b0F), last 30 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/argentina_60day_precip_pct.webp",
-    "thumb": "img/weather/2026-12-10/argentina_60day_precip_pct.thumb.webp",
-    "w": 1600,
-    "h": 1246,
-    "region": "argentina",
-    "window": 60,
-    "var": "precip",
-    "title": "Argentina: Precipitation, % of normal, last 60 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/argentina_60day_tmax_anom.webp",
-    "thumb": "img/weather/2026-12-10/argentina_60day_tmax_anom.thumb.webp",
-    "w": 1600,
-    "h": 1250,
-    "region": "argentina",
-    "window": 60,
-    "var": "tmax",
-    "title": "Argentina: Max temperature vs normal (\u00b0F), last 60 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/argentina_60day_tmin_anom.webp",
-    "thumb": "img/weather/2026-12-10/argentina_60day_tmin_anom.thumb.webp",
-    "w": 1600,
-    "h": 1250,
-    "region": "argentina",
-    "window": 60,
-    "var": "tmin",
-    "title": "Argentina: Min temperature vs normal (\u00b0F), last 60 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/australia_15day_precip_pct.webp",
-    "thumb": "img/weather/2026-12-10/australia_15day_precip_pct.thumb.webp",
-    "w": 1600,
-    "h": 1293,
-    "region": "australia",
-    "window": 15,
-    "var": "precip",
-    "title": "Australia: Precipitation, % of normal, last 15 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/australia_15day_tmax_anom.webp",
-    "thumb": "img/weather/2026-12-10/australia_15day_tmax_anom.thumb.webp",
-    "w": 1600,
-    "h": 1293,
-    "region": "australia",
-    "window": 15,
-    "var": "tmax",
-    "title": "Australia: Max temperature vs normal (\u00b0F), last 15 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/australia_15day_tmin_anom.webp",
-    "thumb": "img/weather/2026-12-10/australia_15day_tmin_anom.thumb.webp",
-    "w": 1600,
-    "h": 1293,
-    "region": "australia",
-    "window": 15,
-    "var": "tmin",
-    "title": "Australia: Min temperature vs normal (\u00b0F), last 15 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/australia_30day_precip_pct.webp",
-    "thumb": "img/weather/2026-12-10/australia_30day_precip_pct.thumb.webp",
-    "w": 1600,
-    "h": 1293,
-    "region": "australia",
-    "window": 30,
-    "var": "precip",
-    "title": "Australia: Precipitation, % of normal, last 30 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/australia_30day_tmax_anom.webp",
-    "thumb": "img/weather/2026-12-10/australia_30day_tmax_anom.thumb.webp",
-    "w": 1600,
-    "h": 1293,
-    "region": "australia",
-    "window": 30,
-    "var": "tmax",
-    "title": "Australia: Max temperature vs normal (\u00b0F), last 30 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/australia_30day_tmin_anom.webp",
-    "thumb": "img/weather/2026-12-10/australia_30day_tmin_anom.thumb.webp",
-    "w": 1600,
-    "h": 1293,
-    "region": "australia",
-    "window": 30,
-    "var": "tmin",
-    "title": "Australia: Min temperature vs normal (\u00b0F), last 30 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/australia_60day_precip_pct.webp",
-    "thumb": "img/weather/2026-12-10/australia_60day_precip_pct.thumb.webp",
-    "w": 1600,
-    "h": 1293,
-    "region": "australia",
-    "window": 60,
-    "var": "precip",
-    "title": "Australia: Precipitation, % of normal, last 60 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/australia_60day_tmax_anom.webp",
-    "thumb": "img/weather/2026-12-10/australia_60day_tmax_anom.thumb.webp",
-    "w": 1600,
-    "h": 1293,
-    "region": "australia",
-    "window": 60,
-    "var": "tmax",
-    "title": "Australia: Max temperature vs normal (\u00b0F), last 60 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/australia_60day_tmin_anom.webp",
-    "thumb": "img/weather/2026-12-10/australia_60day_tmin_anom.thumb.webp",
-    "w": 1600,
-    "h": 1293,
-    "region": "australia",
-    "window": 60,
-    "var": "tmin",
-    "title": "Australia: Min temperature vs normal (\u00b0F), last 60 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/brazil_15day_precip_pct.webp",
-    "thumb": "img/weather/2026-12-10/brazil_15day_precip_pct.thumb.webp",
-    "w": 1600,
-    "h": 1279,
-    "region": "brazil",
-    "window": 15,
-    "var": "precip",
-    "title": "Brazil: Precipitation, % of normal, last 15 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/brazil_15day_tmax_anom.webp",
-    "thumb": "img/weather/2026-12-10/brazil_15day_tmax_anom.thumb.webp",
-    "w": 1600,
-    "h": 1283,
-    "region": "brazil",
-    "window": 15,
-    "var": "tmax",
-    "title": "Brazil: Max temperature vs normal (\u00b0F), last 15 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/brazil_15day_tmin_anom.webp",
-    "thumb": "img/weather/2026-12-10/brazil_15day_tmin_anom.thumb.webp",
-    "w": 1600,
-    "h": 1283,
-    "region": "brazil",
-    "window": 15,
-    "var": "tmin",
-    "title": "Brazil: Min temperature vs normal (\u00b0F), last 15 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/brazil_30day_precip_pct.webp",
-    "thumb": "img/weather/2026-12-10/brazil_30day_precip_pct.thumb.webp",
-    "w": 1600,
-    "h": 1279,
-    "region": "brazil",
-    "window": 30,
-    "var": "precip",
-    "title": "Brazil: Precipitation, % of normal, last 30 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/brazil_30day_tmax_anom.webp",
-    "thumb": "img/weather/2026-12-10/brazil_30day_tmax_anom.thumb.webp",
-    "w": 1600,
-    "h": 1283,
-    "region": "brazil",
-    "window": 30,
-    "var": "tmax",
-    "title": "Brazil: Max temperature vs normal (\u00b0F), last 30 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/brazil_30day_tmin_anom.webp",
-    "thumb": "img/weather/2026-12-10/brazil_30day_tmin_anom.thumb.webp",
-    "w": 1600,
-    "h": 1283,
-    "region": "brazil",
-    "window": 30,
-    "var": "tmin",
-    "title": "Brazil: Min temperature vs normal (\u00b0F), last 30 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/brazil_60day_precip_pct.webp",
-    "thumb": "img/weather/2026-12-10/brazil_60day_precip_pct.thumb.webp",
-    "w": 1600,
-    "h": 1279,
-    "region": "brazil",
-    "window": 60,
-    "var": "precip",
-    "title": "Brazil: Precipitation, % of normal, last 60 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/brazil_60day_tmax_anom.webp",
-    "thumb": "img/weather/2026-12-10/brazil_60day_tmax_anom.thumb.webp",
-    "w": 1600,
-    "h": 1283,
-    "region": "brazil",
-    "window": 60,
-    "var": "tmax",
-    "title": "Brazil: Max temperature vs normal (\u00b0F), last 60 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/brazil_60day_tmin_anom.webp",
-    "thumb": "img/weather/2026-12-10/brazil_60day_tmin_anom.thumb.webp",
-    "w": 1600,
-    "h": 1283,
-    "region": "brazil",
-    "window": 60,
-    "var": "tmin",
-    "title": "Brazil: Min temperature vs normal (\u00b0F), last 60 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/canada_15day_precip_pct.webp",
-    "thumb": "img/weather/2026-12-10/canada_15day_precip_pct.thumb.webp",
-    "w": 1600,
-    "h": 1145,
-    "region": "canada",
-    "window": 15,
-    "var": "precip",
-    "title": "Canada: Precipitation, % of normal, last 15 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/canada_15day_tmax_anom.webp",
-    "thumb": "img/weather/2026-12-10/canada_15day_tmax_anom.thumb.webp",
-    "w": 1600,
-    "h": 1145,
-    "region": "canada",
-    "window": 15,
-    "var": "tmax",
-    "title": "Canada: Max temperature vs normal (\u00b0F), last 15 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/canada_15day_tmin_anom.webp",
-    "thumb": "img/weather/2026-12-10/canada_15day_tmin_anom.thumb.webp",
-    "w": 1600,
-    "h": 1145,
-    "region": "canada",
-    "window": 15,
-    "var": "tmin",
-    "title": "Canada: Min temperature vs normal (\u00b0F), last 15 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/canada_30day_precip_pct.webp",
-    "thumb": "img/weather/2026-12-10/canada_30day_precip_pct.thumb.webp",
-    "w": 1600,
-    "h": 1145,
-    "region": "canada",
-    "window": 30,
-    "var": "precip",
-    "title": "Canada: Precipitation, % of normal, last 30 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/canada_30day_tmax_anom.webp",
-    "thumb": "img/weather/2026-12-10/canada_30day_tmax_anom.thumb.webp",
-    "w": 1600,
-    "h": 1145,
-    "region": "canada",
-    "window": 30,
-    "var": "tmax",
-    "title": "Canada: Max temperature vs normal (\u00b0F), last 30 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/canada_30day_tmin_anom.webp",
-    "thumb": "img/weather/2026-12-10/canada_30day_tmin_anom.thumb.webp",
-    "w": 1600,
-    "h": 1145,
-    "region": "canada",
-    "window": 30,
-    "var": "tmin",
-    "title": "Canada: Min temperature vs normal (\u00b0F), last 30 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/canada_60day_precip_pct.webp",
-    "thumb": "img/weather/2026-12-10/canada_60day_precip_pct.thumb.webp",
-    "w": 1600,
-    "h": 1145,
-    "region": "canada",
-    "window": 60,
-    "var": "precip",
-    "title": "Canada: Precipitation, % of normal, last 60 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/canada_60day_tmax_anom.webp",
-    "thumb": "img/weather/2026-12-10/canada_60day_tmax_anom.thumb.webp",
-    "w": 1600,
-    "h": 1145,
-    "region": "canada",
-    "window": 60,
-    "var": "tmax",
-    "title": "Canada: Max temperature vs normal (\u00b0F), last 60 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/canada_60day_tmin_anom.webp",
-    "thumb": "img/weather/2026-12-10/canada_60day_tmin_anom.thumb.webp",
-    "w": 1600,
-    "h": 1145,
-    "region": "canada",
-    "window": 60,
-    "var": "tmin",
-    "title": "Canada: Min temperature vs normal (\u00b0F), last 60 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/china_15day_precip_pct.webp",
-    "thumb": "img/weather/2026-12-10/china_15day_precip_pct.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "china",
-    "window": 15,
-    "var": "precip",
-    "title": "China: Precipitation, % of normal, last 15 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/china_15day_tmax_anom.webp",
-    "thumb": "img/weather/2026-12-10/china_15day_tmax_anom.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "china",
-    "window": 15,
-    "var": "tmax",
-    "title": "China: Max temperature vs normal (\u00b0F), last 15 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/china_15day_tmin_anom.webp",
-    "thumb": "img/weather/2026-12-10/china_15day_tmin_anom.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "china",
-    "window": 15,
-    "var": "tmin",
-    "title": "China: Min temperature vs normal (\u00b0F), last 15 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/china_30day_precip_pct.webp",
-    "thumb": "img/weather/2026-12-10/china_30day_precip_pct.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "china",
-    "window": 30,
-    "var": "precip",
-    "title": "China: Precipitation, % of normal, last 30 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/china_30day_tmax_anom.webp",
-    "thumb": "img/weather/2026-12-10/china_30day_tmax_anom.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "china",
-    "window": 30,
-    "var": "tmax",
-    "title": "China: Max temperature vs normal (\u00b0F), last 30 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/china_30day_tmin_anom.webp",
-    "thumb": "img/weather/2026-12-10/china_30day_tmin_anom.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "china",
-    "window": 30,
-    "var": "tmin",
-    "title": "China: Min temperature vs normal (\u00b0F), last 30 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/china_60day_precip_pct.webp",
-    "thumb": "img/weather/2026-12-10/china_60day_precip_pct.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "china",
-    "window": 60,
-    "var": "precip",
-    "title": "China: Precipitation, % of normal, last 60 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/china_60day_tmax_anom.webp",
-    "thumb": "img/weather/2026-12-10/china_60day_tmax_anom.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "china",
-    "window": 60,
-    "var": "tmax",
-    "title": "China: Max temperature vs normal (\u00b0F), last 60 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/china_60day_tmin_anom.webp",
-    "thumb": "img/weather/2026-12-10/china_60day_tmin_anom.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "china",
-    "window": 60,
-    "var": "tmin",
-    "title": "China: Min temperature vs normal (\u00b0F), last 60 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/europe_black_sea_15day_precip_pct.webp",
-    "thumb": "img/weather/2026-12-10/europe_black_sea_15day_precip_pct.thumb.webp",
-    "w": 1600,
-    "h": 1233,
-    "region": "europe_black_sea",
-    "window": 15,
-    "var": "precip",
-    "title": "Europe and Black Sea: Precipitation, % of normal, last 15 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/europe_black_sea_15day_tmax_anom.webp",
-    "thumb": "img/weather/2026-12-10/europe_black_sea_15day_tmax_anom.thumb.webp",
-    "w": 1600,
-    "h": 1233,
-    "region": "europe_black_sea",
-    "window": 15,
-    "var": "tmax",
-    "title": "Europe and Black Sea: Max temperature vs normal (\u00b0F), last 15 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/europe_black_sea_15day_tmin_anom.webp",
-    "thumb": "img/weather/2026-12-10/europe_black_sea_15day_tmin_anom.thumb.webp",
-    "w": 1600,
-    "h": 1233,
-    "region": "europe_black_sea",
-    "window": 15,
-    "var": "tmin",
-    "title": "Europe and Black Sea: Min temperature vs normal (\u00b0F), last 15 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/europe_black_sea_30day_precip_pct.webp",
-    "thumb": "img/weather/2026-12-10/europe_black_sea_30day_precip_pct.thumb.webp",
-    "w": 1600,
-    "h": 1233,
-    "region": "europe_black_sea",
-    "window": 30,
-    "var": "precip",
-    "title": "Europe and Black Sea: Precipitation, % of normal, last 30 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/europe_black_sea_30day_tmax_anom.webp",
-    "thumb": "img/weather/2026-12-10/europe_black_sea_30day_tmax_anom.thumb.webp",
-    "w": 1600,
-    "h": 1233,
-    "region": "europe_black_sea",
-    "window": 30,
-    "var": "tmax",
-    "title": "Europe and Black Sea: Max temperature vs normal (\u00b0F), last 30 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/europe_black_sea_30day_tmin_anom.webp",
-    "thumb": "img/weather/2026-12-10/europe_black_sea_30day_tmin_anom.thumb.webp",
-    "w": 1600,
-    "h": 1233,
-    "region": "europe_black_sea",
-    "window": 30,
-    "var": "tmin",
-    "title": "Europe and Black Sea: Min temperature vs normal (\u00b0F), last 30 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/europe_black_sea_60day_precip_pct.webp",
-    "thumb": "img/weather/2026-12-10/europe_black_sea_60day_precip_pct.thumb.webp",
-    "w": 1600,
-    "h": 1233,
-    "region": "europe_black_sea",
-    "window": 60,
-    "var": "precip",
-    "title": "Europe and Black Sea: Precipitation, % of normal, last 60 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/europe_black_sea_60day_tmax_anom.webp",
-    "thumb": "img/weather/2026-12-10/europe_black_sea_60day_tmax_anom.thumb.webp",
-    "w": 1600,
-    "h": 1233,
-    "region": "europe_black_sea",
-    "window": 60,
-    "var": "tmax",
-    "title": "Europe and Black Sea: Max temperature vs normal (\u00b0F), last 60 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/europe_black_sea_60day_tmin_anom.webp",
-    "thumb": "img/weather/2026-12-10/europe_black_sea_60day_tmin_anom.thumb.webp",
-    "w": 1600,
-    "h": 1233,
-    "region": "europe_black_sea",
-    "window": 60,
-    "var": "tmin",
-    "title": "Europe and Black Sea: Min temperature vs normal (\u00b0F), last 60 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/global_15day_precip_pct.webp",
-    "thumb": "img/weather/2026-12-10/global_15day_precip_pct.thumb.webp",
-    "w": 1600,
-    "h": 1072,
-    "region": "global",
-    "window": 15,
-    "var": "precip",
-    "title": "World: Precipitation, % of normal, last 15 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/global_15day_tmax_anom.webp",
-    "thumb": "img/weather/2026-12-10/global_15day_tmax_anom.thumb.webp",
-    "w": 1600,
-    "h": 1072,
-    "region": "global",
-    "window": 15,
-    "var": "tmax",
-    "title": "World: Max temperature vs normal (\u00b0F), last 15 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/global_15day_tmin_anom.webp",
-    "thumb": "img/weather/2026-12-10/global_15day_tmin_anom.thumb.webp",
-    "w": 1600,
-    "h": 1072,
-    "region": "global",
-    "window": 15,
-    "var": "tmin",
-    "title": "World: Min temperature vs normal (\u00b0F), last 15 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/global_30day_precip_pct.webp",
-    "thumb": "img/weather/2026-12-10/global_30day_precip_pct.thumb.webp",
-    "w": 1600,
-    "h": 1072,
-    "region": "global",
-    "window": 30,
-    "var": "precip",
-    "title": "World: Precipitation, % of normal, last 30 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/global_30day_tmax_anom.webp",
-    "thumb": "img/weather/2026-12-10/global_30day_tmax_anom.thumb.webp",
-    "w": 1600,
-    "h": 1072,
-    "region": "global",
-    "window": 30,
-    "var": "tmax",
-    "title": "World: Max temperature vs normal (\u00b0F), last 30 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/global_30day_tmin_anom.webp",
-    "thumb": "img/weather/2026-12-10/global_30day_tmin_anom.thumb.webp",
-    "w": 1600,
-    "h": 1072,
-    "region": "global",
-    "window": 30,
-    "var": "tmin",
-    "title": "World: Min temperature vs normal (\u00b0F), last 30 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/global_60day_precip_pct.webp",
-    "thumb": "img/weather/2026-12-10/global_60day_precip_pct.thumb.webp",
-    "w": 1600,
-    "h": 1072,
-    "region": "global",
-    "window": 60,
-    "var": "precip",
-    "title": "World: Precipitation, % of normal, last 60 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/global_60day_tmax_anom.webp",
-    "thumb": "img/weather/2026-12-10/global_60day_tmax_anom.thumb.webp",
-    "w": 1600,
-    "h": 1072,
-    "region": "global",
-    "window": 60,
-    "var": "tmax",
-    "title": "World: Max temperature vs normal (\u00b0F), last 60 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/global_60day_tmin_anom.webp",
-    "thumb": "img/weather/2026-12-10/global_60day_tmin_anom.thumb.webp",
-    "w": 1600,
-    "h": 1072,
-    "region": "global",
-    "window": 60,
-    "var": "tmin",
-    "title": "World: Min temperature vs normal (\u00b0F), last 60 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/india_15day_precip_pct.webp",
-    "thumb": "img/weather/2026-12-10/india_15day_precip_pct.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "india",
-    "window": 15,
-    "var": "precip",
-    "title": "India: Precipitation, % of normal, last 15 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/india_15day_tmax_anom.webp",
-    "thumb": "img/weather/2026-12-10/india_15day_tmax_anom.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "india",
-    "window": 15,
-    "var": "tmax",
-    "title": "India: Max temperature vs normal (\u00b0F), last 15 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/india_15day_tmin_anom.webp",
-    "thumb": "img/weather/2026-12-10/india_15day_tmin_anom.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "india",
-    "window": 15,
-    "var": "tmin",
-    "title": "India: Min temperature vs normal (\u00b0F), last 15 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/india_30day_precip_pct.webp",
-    "thumb": "img/weather/2026-12-10/india_30day_precip_pct.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "india",
-    "window": 30,
-    "var": "precip",
-    "title": "India: Precipitation, % of normal, last 30 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/india_30day_tmax_anom.webp",
-    "thumb": "img/weather/2026-12-10/india_30day_tmax_anom.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "india",
-    "window": 30,
-    "var": "tmax",
-    "title": "India: Max temperature vs normal (\u00b0F), last 30 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/india_30day_tmin_anom.webp",
-    "thumb": "img/weather/2026-12-10/india_30day_tmin_anom.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "india",
-    "window": 30,
-    "var": "tmin",
-    "title": "India: Min temperature vs normal (\u00b0F), last 30 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/india_60day_precip_pct.webp",
-    "thumb": "img/weather/2026-12-10/india_60day_precip_pct.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "india",
-    "window": 60,
-    "var": "precip",
-    "title": "India: Precipitation, % of normal, last 60 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/india_60day_tmax_anom.webp",
-    "thumb": "img/weather/2026-12-10/india_60day_tmax_anom.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "india",
-    "window": 60,
-    "var": "tmax",
-    "title": "India: Max temperature vs normal (\u00b0F), last 60 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/india_60day_tmin_anom.webp",
-    "thumb": "img/weather/2026-12-10/india_60day_tmin_anom.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "india",
-    "window": 60,
-    "var": "tmin",
-    "title": "India: Min temperature vs normal (\u00b0F), last 60 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/north_africa_15day_precip_pct.webp",
-    "thumb": "img/weather/2026-12-10/north_africa_15day_precip_pct.thumb.webp",
-    "w": 1600,
-    "h": 971,
-    "region": "north_africa",
-    "window": 15,
-    "var": "precip",
-    "title": "North Africa: Precipitation, % of normal, last 15 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/north_africa_15day_tmax_anom.webp",
-    "thumb": "img/weather/2026-12-10/north_africa_15day_tmax_anom.thumb.webp",
-    "w": 1600,
-    "h": 971,
-    "region": "north_africa",
-    "window": 15,
-    "var": "tmax",
-    "title": "North Africa: Max temperature vs normal (\u00b0F), last 15 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/north_africa_15day_tmin_anom.webp",
-    "thumb": "img/weather/2026-12-10/north_africa_15day_tmin_anom.thumb.webp",
-    "w": 1600,
-    "h": 971,
-    "region": "north_africa",
-    "window": 15,
-    "var": "tmin",
-    "title": "North Africa: Min temperature vs normal (\u00b0F), last 15 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/north_africa_30day_precip_pct.webp",
-    "thumb": "img/weather/2026-12-10/north_africa_30day_precip_pct.thumb.webp",
-    "w": 1600,
-    "h": 971,
-    "region": "north_africa",
-    "window": 30,
-    "var": "precip",
-    "title": "North Africa: Precipitation, % of normal, last 30 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/north_africa_30day_tmax_anom.webp",
-    "thumb": "img/weather/2026-12-10/north_africa_30day_tmax_anom.thumb.webp",
-    "w": 1600,
-    "h": 971,
-    "region": "north_africa",
-    "window": 30,
-    "var": "tmax",
-    "title": "North Africa: Max temperature vs normal (\u00b0F), last 30 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/north_africa_30day_tmin_anom.webp",
-    "thumb": "img/weather/2026-12-10/north_africa_30day_tmin_anom.thumb.webp",
-    "w": 1600,
-    "h": 971,
-    "region": "north_africa",
-    "window": 30,
-    "var": "tmin",
-    "title": "North Africa: Min temperature vs normal (\u00b0F), last 30 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/north_africa_60day_precip_pct.webp",
-    "thumb": "img/weather/2026-12-10/north_africa_60day_precip_pct.thumb.webp",
-    "w": 1600,
-    "h": 971,
-    "region": "north_africa",
-    "window": 60,
-    "var": "precip",
-    "title": "North Africa: Precipitation, % of normal, last 60 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/north_africa_60day_tmax_anom.webp",
-    "thumb": "img/weather/2026-12-10/north_africa_60day_tmax_anom.thumb.webp",
-    "w": 1600,
-    "h": 971,
-    "region": "north_africa",
-    "window": 60,
-    "var": "tmax",
-    "title": "North Africa: Max temperature vs normal (\u00b0F), last 60 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/north_africa_60day_tmin_anom.webp",
-    "thumb": "img/weather/2026-12-10/north_africa_60day_tmin_anom.thumb.webp",
-    "w": 1600,
-    "h": 971,
-    "region": "north_africa",
-    "window": 60,
-    "var": "tmin",
-    "title": "North Africa: Min temperature vs normal (\u00b0F), last 60 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/north_america_15day_precip_pct.webp",
-    "thumb": "img/weather/2026-12-10/north_america_15day_precip_pct.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "north_america",
-    "window": 15,
-    "var": "precip",
-    "title": "North America: Precipitation, % of normal, last 15 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/north_america_15day_tmax_anom.webp",
-    "thumb": "img/weather/2026-12-10/north_america_15day_tmax_anom.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "north_america",
-    "window": 15,
-    "var": "tmax",
-    "title": "North America: Max temperature vs normal (\u00b0F), last 15 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/north_america_15day_tmin_anom.webp",
-    "thumb": "img/weather/2026-12-10/north_america_15day_tmin_anom.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "north_america",
-    "window": 15,
-    "var": "tmin",
-    "title": "North America: Min temperature vs normal (\u00b0F), last 15 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/north_america_30day_precip_pct.webp",
-    "thumb": "img/weather/2026-12-10/north_america_30day_precip_pct.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "north_america",
-    "window": 30,
-    "var": "precip",
-    "title": "North America: Precipitation, % of normal, last 30 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/north_america_30day_tmax_anom.webp",
-    "thumb": "img/weather/2026-12-10/north_america_30day_tmax_anom.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "north_america",
-    "window": 30,
-    "var": "tmax",
-    "title": "North America: Max temperature vs normal (\u00b0F), last 30 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/north_america_30day_tmin_anom.webp",
-    "thumb": "img/weather/2026-12-10/north_america_30day_tmin_anom.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "north_america",
-    "window": 30,
-    "var": "tmin",
-    "title": "North America: Min temperature vs normal (\u00b0F), last 30 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/north_america_60day_precip_pct.webp",
-    "thumb": "img/weather/2026-12-10/north_america_60day_precip_pct.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "north_america",
-    "window": 60,
-    "var": "precip",
-    "title": "North America: Precipitation, % of normal, last 60 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/north_america_60day_tmax_anom.webp",
-    "thumb": "img/weather/2026-12-10/north_america_60day_tmax_anom.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "north_america",
-    "window": 60,
-    "var": "tmax",
-    "title": "North America: Max temperature vs normal (\u00b0F), last 60 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/north_america_60day_tmin_anom.webp",
-    "thumb": "img/weather/2026-12-10/north_america_60day_tmin_anom.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "north_america",
-    "window": 60,
-    "var": "tmin",
-    "title": "North America: Min temperature vs normal (\u00b0F), last 60 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/russia_kazakhstan_15day_precip_pct.webp",
-    "thumb": "img/weather/2026-12-10/russia_kazakhstan_15day_precip_pct.thumb.webp",
-    "w": 1600,
-    "h": 1121,
-    "region": "russia_kazakhstan",
-    "window": 15,
-    "var": "precip",
-    "title": "Russia and Kazakhstan: Precipitation, % of normal, last 15 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/russia_kazakhstan_15day_tmax_anom.webp",
-    "thumb": "img/weather/2026-12-10/russia_kazakhstan_15day_tmax_anom.thumb.webp",
-    "w": 1600,
-    "h": 1121,
-    "region": "russia_kazakhstan",
-    "window": 15,
-    "var": "tmax",
-    "title": "Russia and Kazakhstan: Max temperature vs normal (\u00b0F), last 15 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/russia_kazakhstan_15day_tmin_anom.webp",
-    "thumb": "img/weather/2026-12-10/russia_kazakhstan_15day_tmin_anom.thumb.webp",
-    "w": 1600,
-    "h": 1121,
-    "region": "russia_kazakhstan",
-    "window": 15,
-    "var": "tmin",
-    "title": "Russia and Kazakhstan: Min temperature vs normal (\u00b0F), last 15 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/russia_kazakhstan_30day_precip_pct.webp",
-    "thumb": "img/weather/2026-12-10/russia_kazakhstan_30day_precip_pct.thumb.webp",
-    "w": 1600,
-    "h": 1121,
-    "region": "russia_kazakhstan",
-    "window": 30,
-    "var": "precip",
-    "title": "Russia and Kazakhstan: Precipitation, % of normal, last 30 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/russia_kazakhstan_30day_tmax_anom.webp",
-    "thumb": "img/weather/2026-12-10/russia_kazakhstan_30day_tmax_anom.thumb.webp",
-    "w": 1600,
-    "h": 1121,
-    "region": "russia_kazakhstan",
-    "window": 30,
-    "var": "tmax",
-    "title": "Russia and Kazakhstan: Max temperature vs normal (\u00b0F), last 30 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/russia_kazakhstan_30day_tmin_anom.webp",
-    "thumb": "img/weather/2026-12-10/russia_kazakhstan_30day_tmin_anom.thumb.webp",
-    "w": 1600,
-    "h": 1121,
-    "region": "russia_kazakhstan",
-    "window": 30,
-    "var": "tmin",
-    "title": "Russia and Kazakhstan: Min temperature vs normal (\u00b0F), last 30 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/russia_kazakhstan_60day_precip_pct.webp",
-    "thumb": "img/weather/2026-12-10/russia_kazakhstan_60day_precip_pct.thumb.webp",
-    "w": 1600,
-    "h": 1121,
-    "region": "russia_kazakhstan",
-    "window": 60,
-    "var": "precip",
-    "title": "Russia and Kazakhstan: Precipitation, % of normal, last 60 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/russia_kazakhstan_60day_tmax_anom.webp",
-    "thumb": "img/weather/2026-12-10/russia_kazakhstan_60day_tmax_anom.thumb.webp",
-    "w": 1600,
-    "h": 1121,
-    "region": "russia_kazakhstan",
-    "window": 60,
-    "var": "tmax",
-    "title": "Russia and Kazakhstan: Max temperature vs normal (\u00b0F), last 60 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/russia_kazakhstan_60day_tmin_anom.webp",
-    "thumb": "img/weather/2026-12-10/russia_kazakhstan_60day_tmin_anom.thumb.webp",
-    "w": 1600,
-    "h": 1121,
-    "region": "russia_kazakhstan",
-    "window": 60,
-    "var": "tmin",
-    "title": "Russia and Kazakhstan: Min temperature vs normal (\u00b0F), last 60 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/south_africa_15day_precip_pct.webp",
-    "thumb": "img/weather/2026-12-10/south_africa_15day_precip_pct.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "south_africa",
-    "window": 15,
-    "var": "precip",
-    "title": "South Africa: Precipitation, % of normal, last 15 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/south_africa_15day_tmax_anom.webp",
-    "thumb": "img/weather/2026-12-10/south_africa_15day_tmax_anom.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "south_africa",
-    "window": 15,
-    "var": "tmax",
-    "title": "South Africa: Max temperature vs normal (\u00b0F), last 15 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/south_africa_15day_tmin_anom.webp",
-    "thumb": "img/weather/2026-12-10/south_africa_15day_tmin_anom.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "south_africa",
-    "window": 15,
-    "var": "tmin",
-    "title": "South Africa: Min temperature vs normal (\u00b0F), last 15 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/south_africa_30day_precip_pct.webp",
-    "thumb": "img/weather/2026-12-10/south_africa_30day_precip_pct.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "south_africa",
-    "window": 30,
-    "var": "precip",
-    "title": "South Africa: Precipitation, % of normal, last 30 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/south_africa_30day_tmax_anom.webp",
-    "thumb": "img/weather/2026-12-10/south_africa_30day_tmax_anom.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "south_africa",
-    "window": 30,
-    "var": "tmax",
-    "title": "South Africa: Max temperature vs normal (\u00b0F), last 30 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/south_africa_30day_tmin_anom.webp",
-    "thumb": "img/weather/2026-12-10/south_africa_30day_tmin_anom.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "south_africa",
-    "window": 30,
-    "var": "tmin",
-    "title": "South Africa: Min temperature vs normal (\u00b0F), last 30 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/south_africa_60day_precip_pct.webp",
-    "thumb": "img/weather/2026-12-10/south_africa_60day_precip_pct.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "south_africa",
-    "window": 60,
-    "var": "precip",
-    "title": "South Africa: Precipitation, % of normal, last 60 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/south_africa_60day_tmax_anom.webp",
-    "thumb": "img/weather/2026-12-10/south_africa_60day_tmax_anom.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "south_africa",
-    "window": 60,
-    "var": "tmax",
-    "title": "South Africa: Max temperature vs normal (\u00b0F), last 60 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/south_africa_60day_tmin_anom.webp",
-    "thumb": "img/weather/2026-12-10/south_africa_60day_tmin_anom.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "south_africa",
-    "window": 60,
-    "var": "tmin",
-    "title": "South Africa: Min temperature vs normal (\u00b0F), last 60 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/south_america_15day_precip_pct.webp",
-    "thumb": "img/weather/2026-12-10/south_america_15day_precip_pct.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "south_america",
-    "window": 15,
-    "var": "precip",
-    "title": "South America: Precipitation, % of normal, last 15 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/south_america_15day_tmax_anom.webp",
-    "thumb": "img/weather/2026-12-10/south_america_15day_tmax_anom.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "south_america",
-    "window": 15,
-    "var": "tmax",
-    "title": "South America: Max temperature vs normal (\u00b0F), last 15 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/south_america_15day_tmin_anom.webp",
-    "thumb": "img/weather/2026-12-10/south_america_15day_tmin_anom.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "south_america",
-    "window": 15,
-    "var": "tmin",
-    "title": "South America: Min temperature vs normal (\u00b0F), last 15 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/south_america_30day_precip_pct.webp",
-    "thumb": "img/weather/2026-12-10/south_america_30day_precip_pct.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "south_america",
-    "window": 30,
-    "var": "precip",
-    "title": "South America: Precipitation, % of normal, last 30 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/south_america_30day_tmax_anom.webp",
-    "thumb": "img/weather/2026-12-10/south_america_30day_tmax_anom.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "south_america",
-    "window": 30,
-    "var": "tmax",
-    "title": "South America: Max temperature vs normal (\u00b0F), last 30 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/south_america_30day_tmin_anom.webp",
-    "thumb": "img/weather/2026-12-10/south_america_30day_tmin_anom.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "south_america",
-    "window": 30,
-    "var": "tmin",
-    "title": "South America: Min temperature vs normal (\u00b0F), last 30 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/south_america_60day_precip_pct.webp",
-    "thumb": "img/weather/2026-12-10/south_america_60day_precip_pct.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "south_america",
-    "window": 60,
-    "var": "precip",
-    "title": "South America: Precipitation, % of normal, last 60 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/south_america_60day_tmax_anom.webp",
-    "thumb": "img/weather/2026-12-10/south_america_60day_tmax_anom.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "south_america",
-    "window": 60,
-    "var": "tmax",
-    "title": "South America: Max temperature vs normal (\u00b0F), last 60 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/south_america_60day_tmin_anom.webp",
-    "thumb": "img/weather/2026-12-10/south_america_60day_tmin_anom.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "south_america",
-    "window": 60,
-    "var": "tmin",
-    "title": "South America: Min temperature vs normal (\u00b0F), last 60 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/southeast_asia_15day_precip_pct.webp",
-    "thumb": "img/weather/2026-12-10/southeast_asia_15day_precip_pct.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "southeast_asia",
-    "window": 15,
-    "var": "precip",
-    "title": "Southeast Asia: Precipitation, % of normal, last 15 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/southeast_asia_15day_tmax_anom.webp",
-    "thumb": "img/weather/2026-12-10/southeast_asia_15day_tmax_anom.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "southeast_asia",
-    "window": 15,
-    "var": "tmax",
-    "title": "Southeast Asia: Max temperature vs normal (\u00b0F), last 15 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/southeast_asia_15day_tmin_anom.webp",
-    "thumb": "img/weather/2026-12-10/southeast_asia_15day_tmin_anom.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "southeast_asia",
-    "window": 15,
-    "var": "tmin",
-    "title": "Southeast Asia: Min temperature vs normal (\u00b0F), last 15 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/southeast_asia_30day_precip_pct.webp",
-    "thumb": "img/weather/2026-12-10/southeast_asia_30day_precip_pct.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "southeast_asia",
-    "window": 30,
-    "var": "precip",
-    "title": "Southeast Asia: Precipitation, % of normal, last 30 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/southeast_asia_30day_tmax_anom.webp",
-    "thumb": "img/weather/2026-12-10/southeast_asia_30day_tmax_anom.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "southeast_asia",
-    "window": 30,
-    "var": "tmax",
-    "title": "Southeast Asia: Max temperature vs normal (\u00b0F), last 30 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/southeast_asia_30day_tmin_anom.webp",
-    "thumb": "img/weather/2026-12-10/southeast_asia_30day_tmin_anom.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "southeast_asia",
-    "window": 30,
-    "var": "tmin",
-    "title": "Southeast Asia: Min temperature vs normal (\u00b0F), last 30 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/southeast_asia_60day_precip_pct.webp",
-    "thumb": "img/weather/2026-12-10/southeast_asia_60day_precip_pct.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "southeast_asia",
-    "window": 60,
-    "var": "precip",
-    "title": "Southeast Asia: Precipitation, % of normal, last 60 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/southeast_asia_60day_tmax_anom.webp",
-    "thumb": "img/weather/2026-12-10/southeast_asia_60day_tmax_anom.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "southeast_asia",
-    "window": 60,
-    "var": "tmax",
-    "title": "Southeast Asia: Max temperature vs normal (\u00b0F), last 60 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/southeast_asia_60day_tmin_anom.webp",
-    "thumb": "img/weather/2026-12-10/southeast_asia_60day_tmin_anom.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "southeast_asia",
-    "window": 60,
-    "var": "tmin",
-    "title": "Southeast Asia: Min temperature vs normal (\u00b0F), last 60 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/ukraine_15day_precip_pct.webp",
-    "thumb": "img/weather/2026-12-10/ukraine_15day_precip_pct.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "ukraine",
-    "window": 15,
-    "var": "precip",
-    "title": "Ukraine: Precipitation, % of normal, last 15 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/ukraine_15day_tmax_anom.webp",
-    "thumb": "img/weather/2026-12-10/ukraine_15day_tmax_anom.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "ukraine",
-    "window": 15,
-    "var": "tmax",
-    "title": "Ukraine: Max temperature vs normal (\u00b0F), last 15 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/ukraine_15day_tmin_anom.webp",
-    "thumb": "img/weather/2026-12-10/ukraine_15day_tmin_anom.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "ukraine",
-    "window": 15,
-    "var": "tmin",
-    "title": "Ukraine: Min temperature vs normal (\u00b0F), last 15 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/ukraine_30day_precip_pct.webp",
-    "thumb": "img/weather/2026-12-10/ukraine_30day_precip_pct.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "ukraine",
-    "window": 30,
-    "var": "precip",
-    "title": "Ukraine: Precipitation, % of normal, last 30 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/ukraine_30day_tmax_anom.webp",
-    "thumb": "img/weather/2026-12-10/ukraine_30day_tmax_anom.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "ukraine",
-    "window": 30,
-    "var": "tmax",
-    "title": "Ukraine: Max temperature vs normal (\u00b0F), last 30 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/ukraine_30day_tmin_anom.webp",
-    "thumb": "img/weather/2026-12-10/ukraine_30day_tmin_anom.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "ukraine",
-    "window": 30,
-    "var": "tmin",
-    "title": "Ukraine: Min temperature vs normal (\u00b0F), last 30 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/ukraine_60day_precip_pct.webp",
-    "thumb": "img/weather/2026-12-10/ukraine_60day_precip_pct.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "ukraine",
-    "window": 60,
-    "var": "precip",
-    "title": "Ukraine: Precipitation, % of normal, last 60 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/ukraine_60day_tmax_anom.webp",
-    "thumb": "img/weather/2026-12-10/ukraine_60day_tmax_anom.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "ukraine",
-    "window": 60,
-    "var": "tmax",
-    "title": "Ukraine: Max temperature vs normal (\u00b0F), last 60 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/ukraine_60day_tmin_anom.webp",
-    "thumb": "img/weather/2026-12-10/ukraine_60day_tmin_anom.thumb.webp",
-    "w": 1600,
-    "h": 1328,
-    "region": "ukraine",
-    "window": 60,
-    "var": "tmin",
-    "title": "Ukraine: Min temperature vs normal (\u00b0F), last 60 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/united_states_15day_precip_pct.webp",
-    "thumb": "img/weather/2026-12-10/united_states_15day_precip_pct.thumb.webp",
-    "w": 1600,
-    "h": 1162,
-    "region": "united_states",
-    "window": 15,
-    "var": "precip",
-    "title": "United States: Precipitation, % of normal, last 15 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/united_states_15day_tmax_anom.webp",
-    "thumb": "img/weather/2026-12-10/united_states_15day_tmax_anom.thumb.webp",
-    "w": 1600,
-    "h": 1162,
-    "region": "united_states",
-    "window": 15,
-    "var": "tmax",
-    "title": "United States: Max temperature vs normal (\u00b0F), last 15 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/united_states_15day_tmin_anom.webp",
-    "thumb": "img/weather/2026-12-10/united_states_15day_tmin_anom.thumb.webp",
-    "w": 1600,
-    "h": 1162,
-    "region": "united_states",
-    "window": 15,
-    "var": "tmin",
-    "title": "United States: Min temperature vs normal (\u00b0F), last 15 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/united_states_30day_precip_pct.webp",
-    "thumb": "img/weather/2026-12-10/united_states_30day_precip_pct.thumb.webp",
-    "w": 1600,
-    "h": 1162,
-    "region": "united_states",
-    "window": 30,
-    "var": "precip",
-    "title": "United States: Precipitation, % of normal, last 30 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/united_states_30day_tmax_anom.webp",
-    "thumb": "img/weather/2026-12-10/united_states_30day_tmax_anom.thumb.webp",
-    "w": 1600,
-    "h": 1162,
-    "region": "united_states",
-    "window": 30,
-    "var": "tmax",
-    "title": "United States: Max temperature vs normal (\u00b0F), last 30 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/united_states_30day_tmin_anom.webp",
-    "thumb": "img/weather/2026-12-10/united_states_30day_tmin_anom.thumb.webp",
-    "w": 1600,
-    "h": 1162,
-    "region": "united_states",
-    "window": 30,
-    "var": "tmin",
-    "title": "United States: Min temperature vs normal (\u00b0F), last 30 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/united_states_60day_precip_pct.webp",
-    "thumb": "img/weather/2026-12-10/united_states_60day_precip_pct.thumb.webp",
-    "w": 1600,
-    "h": 1162,
-    "region": "united_states",
-    "window": 60,
-    "var": "precip",
-    "title": "United States: Precipitation, % of normal, last 60 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/united_states_60day_tmax_anom.webp",
-    "thumb": "img/weather/2026-12-10/united_states_60day_tmax_anom.thumb.webp",
-    "w": 1600,
-    "h": 1162,
-    "region": "united_states",
-    "window": 60,
-    "var": "tmax",
-    "title": "United States: Max temperature vs normal (\u00b0F), last 60 days to 2026-12-10"
-   },
-   {
-    "src": "img/weather/2026-12-10/united_states_60day_tmin_anom.webp",
-    "thumb": "img/weather/2026-12-10/united_states_60day_tmin_anom.thumb.webp",
-    "w": 1600,
-    "h": 1162,
-    "region": "united_states",
-    "window": 60,
-    "var": "tmin",
-    "title": "United States: Min temperature vs normal (\u00b0F), last 60 days to 2026-12-10"
-   }
-  ],
   "2026-12-11": [
    {
     "src": "img/weather/2026-12-11/argentina_15day_precip_pct.webp",
@@ -10111,6 +8669,1448 @@
     "window": 60,
     "var": "tmin",
     "title": "United States: Min temperature vs normal (\u00b0F), last 60 days to 2026-12-16"
+   }
+  ],
+  "2026-12-17": [
+   {
+    "src": "img/weather/2026-12-17/argentina_15day_precip_pct.webp",
+    "thumb": "img/weather/2026-12-17/argentina_15day_precip_pct.thumb.webp",
+    "w": 1444,
+    "h": 1343,
+    "region": "argentina",
+    "window": 15,
+    "var": "precip",
+    "title": "Argentina: Precipitation, % of normal, last 15 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/argentina_15day_tmax_anom.webp",
+    "thumb": "img/weather/2026-12-17/argentina_15day_tmax_anom.thumb.webp",
+    "w": 1439,
+    "h": 1343,
+    "region": "argentina",
+    "window": 15,
+    "var": "tmax",
+    "title": "Argentina: Max temperature vs normal (\u00b0F), last 15 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/argentina_15day_tmin_anom.webp",
+    "thumb": "img/weather/2026-12-17/argentina_15day_tmin_anom.thumb.webp",
+    "w": 1439,
+    "h": 1343,
+    "region": "argentina",
+    "window": 15,
+    "var": "tmin",
+    "title": "Argentina: Min temperature vs normal (\u00b0F), last 15 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/argentina_30day_precip_pct.webp",
+    "thumb": "img/weather/2026-12-17/argentina_30day_precip_pct.thumb.webp",
+    "w": 1444,
+    "h": 1343,
+    "region": "argentina",
+    "window": 30,
+    "var": "precip",
+    "title": "Argentina: Precipitation, % of normal, last 30 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/argentina_30day_tmax_anom.webp",
+    "thumb": "img/weather/2026-12-17/argentina_30day_tmax_anom.thumb.webp",
+    "w": 1439,
+    "h": 1343,
+    "region": "argentina",
+    "window": 30,
+    "var": "tmax",
+    "title": "Argentina: Max temperature vs normal (\u00b0F), last 30 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/argentina_30day_tmin_anom.webp",
+    "thumb": "img/weather/2026-12-17/argentina_30day_tmin_anom.thumb.webp",
+    "w": 1439,
+    "h": 1343,
+    "region": "argentina",
+    "window": 30,
+    "var": "tmin",
+    "title": "Argentina: Min temperature vs normal (\u00b0F), last 30 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/argentina_60day_precip_pct.webp",
+    "thumb": "img/weather/2026-12-17/argentina_60day_precip_pct.thumb.webp",
+    "w": 1444,
+    "h": 1343,
+    "region": "argentina",
+    "window": 60,
+    "var": "precip",
+    "title": "Argentina: Precipitation, % of normal, last 60 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/argentina_60day_tmax_anom.webp",
+    "thumb": "img/weather/2026-12-17/argentina_60day_tmax_anom.thumb.webp",
+    "w": 1439,
+    "h": 1343,
+    "region": "argentina",
+    "window": 60,
+    "var": "tmax",
+    "title": "Argentina: Max temperature vs normal (\u00b0F), last 60 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/argentina_60day_tmin_anom.webp",
+    "thumb": "img/weather/2026-12-17/argentina_60day_tmin_anom.thumb.webp",
+    "w": 1439,
+    "h": 1343,
+    "region": "argentina",
+    "window": 60,
+    "var": "tmin",
+    "title": "Argentina: Min temperature vs normal (\u00b0F), last 60 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/australia_15day_precip_pct.webp",
+    "thumb": "img/weather/2026-12-17/australia_15day_precip_pct.thumb.webp",
+    "w": 1600,
+    "h": 1283,
+    "region": "australia",
+    "window": 15,
+    "var": "precip",
+    "title": "Australia: Precipitation, % of normal, last 15 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/australia_15day_tmax_anom.webp",
+    "thumb": "img/weather/2026-12-17/australia_15day_tmax_anom.thumb.webp",
+    "w": 1600,
+    "h": 1283,
+    "region": "australia",
+    "window": 15,
+    "var": "tmax",
+    "title": "Australia: Max temperature vs normal (\u00b0F), last 15 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/australia_15day_tmin_anom.webp",
+    "thumb": "img/weather/2026-12-17/australia_15day_tmin_anom.thumb.webp",
+    "w": 1600,
+    "h": 1283,
+    "region": "australia",
+    "window": 15,
+    "var": "tmin",
+    "title": "Australia: Min temperature vs normal (\u00b0F), last 15 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/australia_30day_precip_pct.webp",
+    "thumb": "img/weather/2026-12-17/australia_30day_precip_pct.thumb.webp",
+    "w": 1600,
+    "h": 1283,
+    "region": "australia",
+    "window": 30,
+    "var": "precip",
+    "title": "Australia: Precipitation, % of normal, last 30 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/australia_30day_tmax_anom.webp",
+    "thumb": "img/weather/2026-12-17/australia_30day_tmax_anom.thumb.webp",
+    "w": 1600,
+    "h": 1283,
+    "region": "australia",
+    "window": 30,
+    "var": "tmax",
+    "title": "Australia: Max temperature vs normal (\u00b0F), last 30 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/australia_30day_tmin_anom.webp",
+    "thumb": "img/weather/2026-12-17/australia_30day_tmin_anom.thumb.webp",
+    "w": 1600,
+    "h": 1283,
+    "region": "australia",
+    "window": 30,
+    "var": "tmin",
+    "title": "Australia: Min temperature vs normal (\u00b0F), last 30 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/australia_60day_precip_pct.webp",
+    "thumb": "img/weather/2026-12-17/australia_60day_precip_pct.thumb.webp",
+    "w": 1600,
+    "h": 1283,
+    "region": "australia",
+    "window": 60,
+    "var": "precip",
+    "title": "Australia: Precipitation, % of normal, last 60 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/australia_60day_tmax_anom.webp",
+    "thumb": "img/weather/2026-12-17/australia_60day_tmax_anom.thumb.webp",
+    "w": 1600,
+    "h": 1283,
+    "region": "australia",
+    "window": 60,
+    "var": "tmax",
+    "title": "Australia: Max temperature vs normal (\u00b0F), last 60 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/australia_60day_tmin_anom.webp",
+    "thumb": "img/weather/2026-12-17/australia_60day_tmin_anom.thumb.webp",
+    "w": 1600,
+    "h": 1283,
+    "region": "australia",
+    "window": 60,
+    "var": "tmin",
+    "title": "Australia: Min temperature vs normal (\u00b0F), last 60 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/brazil_15day_precip_pct.webp",
+    "thumb": "img/weather/2026-12-17/brazil_15day_precip_pct.thumb.webp",
+    "w": 1399,
+    "h": 1343,
+    "region": "brazil",
+    "window": 15,
+    "var": "precip",
+    "title": "Brazil: Precipitation, % of normal, last 15 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/brazil_15day_tmax_anom.webp",
+    "thumb": "img/weather/2026-12-17/brazil_15day_tmax_anom.thumb.webp",
+    "w": 1393,
+    "h": 1343,
+    "region": "brazil",
+    "window": 15,
+    "var": "tmax",
+    "title": "Brazil: Max temperature vs normal (\u00b0F), last 15 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/brazil_15day_tmin_anom.webp",
+    "thumb": "img/weather/2026-12-17/brazil_15day_tmin_anom.thumb.webp",
+    "w": 1393,
+    "h": 1343,
+    "region": "brazil",
+    "window": 15,
+    "var": "tmin",
+    "title": "Brazil: Min temperature vs normal (\u00b0F), last 15 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/brazil_30day_precip_pct.webp",
+    "thumb": "img/weather/2026-12-17/brazil_30day_precip_pct.thumb.webp",
+    "w": 1399,
+    "h": 1343,
+    "region": "brazil",
+    "window": 30,
+    "var": "precip",
+    "title": "Brazil: Precipitation, % of normal, last 30 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/brazil_30day_tmax_anom.webp",
+    "thumb": "img/weather/2026-12-17/brazil_30day_tmax_anom.thumb.webp",
+    "w": 1393,
+    "h": 1343,
+    "region": "brazil",
+    "window": 30,
+    "var": "tmax",
+    "title": "Brazil: Max temperature vs normal (\u00b0F), last 30 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/brazil_30day_tmin_anom.webp",
+    "thumb": "img/weather/2026-12-17/brazil_30day_tmin_anom.thumb.webp",
+    "w": 1393,
+    "h": 1343,
+    "region": "brazil",
+    "window": 30,
+    "var": "tmin",
+    "title": "Brazil: Min temperature vs normal (\u00b0F), last 30 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/brazil_60day_precip_pct.webp",
+    "thumb": "img/weather/2026-12-17/brazil_60day_precip_pct.thumb.webp",
+    "w": 1399,
+    "h": 1343,
+    "region": "brazil",
+    "window": 60,
+    "var": "precip",
+    "title": "Brazil: Precipitation, % of normal, last 60 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/brazil_60day_tmax_anom.webp",
+    "thumb": "img/weather/2026-12-17/brazil_60day_tmax_anom.thumb.webp",
+    "w": 1393,
+    "h": 1343,
+    "region": "brazil",
+    "window": 60,
+    "var": "tmax",
+    "title": "Brazil: Max temperature vs normal (\u00b0F), last 60 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/brazil_60day_tmin_anom.webp",
+    "thumb": "img/weather/2026-12-17/brazil_60day_tmin_anom.thumb.webp",
+    "w": 1393,
+    "h": 1343,
+    "region": "brazil",
+    "window": 60,
+    "var": "tmin",
+    "title": "Brazil: Min temperature vs normal (\u00b0F), last 60 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/canada_15day_precip_pct.webp",
+    "thumb": "img/weather/2026-12-17/canada_15day_precip_pct.thumb.webp",
+    "w": 1600,
+    "h": 1134,
+    "region": "canada",
+    "window": 15,
+    "var": "precip",
+    "title": "Canada: Precipitation, % of normal, last 15 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/canada_15day_tmax_anom.webp",
+    "thumb": "img/weather/2026-12-17/canada_15day_tmax_anom.thumb.webp",
+    "w": 1600,
+    "h": 1134,
+    "region": "canada",
+    "window": 15,
+    "var": "tmax",
+    "title": "Canada: Max temperature vs normal (\u00b0F), last 15 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/canada_15day_tmin_anom.webp",
+    "thumb": "img/weather/2026-12-17/canada_15day_tmin_anom.thumb.webp",
+    "w": 1600,
+    "h": 1134,
+    "region": "canada",
+    "window": 15,
+    "var": "tmin",
+    "title": "Canada: Min temperature vs normal (\u00b0F), last 15 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/canada_30day_precip_pct.webp",
+    "thumb": "img/weather/2026-12-17/canada_30day_precip_pct.thumb.webp",
+    "w": 1600,
+    "h": 1134,
+    "region": "canada",
+    "window": 30,
+    "var": "precip",
+    "title": "Canada: Precipitation, % of normal, last 30 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/canada_30day_tmax_anom.webp",
+    "thumb": "img/weather/2026-12-17/canada_30day_tmax_anom.thumb.webp",
+    "w": 1600,
+    "h": 1134,
+    "region": "canada",
+    "window": 30,
+    "var": "tmax",
+    "title": "Canada: Max temperature vs normal (\u00b0F), last 30 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/canada_30day_tmin_anom.webp",
+    "thumb": "img/weather/2026-12-17/canada_30day_tmin_anom.thumb.webp",
+    "w": 1600,
+    "h": 1134,
+    "region": "canada",
+    "window": 30,
+    "var": "tmin",
+    "title": "Canada: Min temperature vs normal (\u00b0F), last 30 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/canada_60day_precip_pct.webp",
+    "thumb": "img/weather/2026-12-17/canada_60day_precip_pct.thumb.webp",
+    "w": 1600,
+    "h": 1134,
+    "region": "canada",
+    "window": 60,
+    "var": "precip",
+    "title": "Canada: Precipitation, % of normal, last 60 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/canada_60day_tmax_anom.webp",
+    "thumb": "img/weather/2026-12-17/canada_60day_tmax_anom.thumb.webp",
+    "w": 1600,
+    "h": 1134,
+    "region": "canada",
+    "window": 60,
+    "var": "tmax",
+    "title": "Canada: Max temperature vs normal (\u00b0F), last 60 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/canada_60day_tmin_anom.webp",
+    "thumb": "img/weather/2026-12-17/canada_60day_tmin_anom.thumb.webp",
+    "w": 1600,
+    "h": 1134,
+    "region": "canada",
+    "window": 60,
+    "var": "tmin",
+    "title": "Canada: Min temperature vs normal (\u00b0F), last 60 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/china_15day_precip_pct.webp",
+    "thumb": "img/weather/2026-12-17/china_15day_precip_pct.thumb.webp",
+    "w": 1335,
+    "h": 1343,
+    "region": "china",
+    "window": 15,
+    "var": "precip",
+    "title": "China: Precipitation, % of normal, last 15 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/china_15day_tmax_anom.webp",
+    "thumb": "img/weather/2026-12-17/china_15day_tmax_anom.thumb.webp",
+    "w": 1335,
+    "h": 1343,
+    "region": "china",
+    "window": 15,
+    "var": "tmax",
+    "title": "China: Max temperature vs normal (\u00b0F), last 15 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/china_15day_tmin_anom.webp",
+    "thumb": "img/weather/2026-12-17/china_15day_tmin_anom.thumb.webp",
+    "w": 1335,
+    "h": 1343,
+    "region": "china",
+    "window": 15,
+    "var": "tmin",
+    "title": "China: Min temperature vs normal (\u00b0F), last 15 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/china_30day_precip_pct.webp",
+    "thumb": "img/weather/2026-12-17/china_30day_precip_pct.thumb.webp",
+    "w": 1335,
+    "h": 1343,
+    "region": "china",
+    "window": 30,
+    "var": "precip",
+    "title": "China: Precipitation, % of normal, last 30 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/china_30day_tmax_anom.webp",
+    "thumb": "img/weather/2026-12-17/china_30day_tmax_anom.thumb.webp",
+    "w": 1335,
+    "h": 1343,
+    "region": "china",
+    "window": 30,
+    "var": "tmax",
+    "title": "China: Max temperature vs normal (\u00b0F), last 30 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/china_30day_tmin_anom.webp",
+    "thumb": "img/weather/2026-12-17/china_30day_tmin_anom.thumb.webp",
+    "w": 1335,
+    "h": 1343,
+    "region": "china",
+    "window": 30,
+    "var": "tmin",
+    "title": "China: Min temperature vs normal (\u00b0F), last 30 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/china_60day_precip_pct.webp",
+    "thumb": "img/weather/2026-12-17/china_60day_precip_pct.thumb.webp",
+    "w": 1335,
+    "h": 1343,
+    "region": "china",
+    "window": 60,
+    "var": "precip",
+    "title": "China: Precipitation, % of normal, last 60 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/china_60day_tmax_anom.webp",
+    "thumb": "img/weather/2026-12-17/china_60day_tmax_anom.thumb.webp",
+    "w": 1335,
+    "h": 1343,
+    "region": "china",
+    "window": 60,
+    "var": "tmax",
+    "title": "China: Max temperature vs normal (\u00b0F), last 60 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/china_60day_tmin_anom.webp",
+    "thumb": "img/weather/2026-12-17/china_60day_tmin_anom.thumb.webp",
+    "w": 1335,
+    "h": 1343,
+    "region": "china",
+    "window": 60,
+    "var": "tmin",
+    "title": "China: Min temperature vs normal (\u00b0F), last 60 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/europe_black_sea_15day_precip_pct.webp",
+    "thumb": "img/weather/2026-12-17/europe_black_sea_15day_precip_pct.thumb.webp",
+    "w": 1600,
+    "h": 1223,
+    "region": "europe_black_sea",
+    "window": 15,
+    "var": "precip",
+    "title": "Europe and Black Sea: Precipitation, % of normal, last 15 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/europe_black_sea_15day_tmax_anom.webp",
+    "thumb": "img/weather/2026-12-17/europe_black_sea_15day_tmax_anom.thumb.webp",
+    "w": 1600,
+    "h": 1223,
+    "region": "europe_black_sea",
+    "window": 15,
+    "var": "tmax",
+    "title": "Europe and Black Sea: Max temperature vs normal (\u00b0F), last 15 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/europe_black_sea_15day_tmin_anom.webp",
+    "thumb": "img/weather/2026-12-17/europe_black_sea_15day_tmin_anom.thumb.webp",
+    "w": 1600,
+    "h": 1223,
+    "region": "europe_black_sea",
+    "window": 15,
+    "var": "tmin",
+    "title": "Europe and Black Sea: Min temperature vs normal (\u00b0F), last 15 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/europe_black_sea_30day_precip_pct.webp",
+    "thumb": "img/weather/2026-12-17/europe_black_sea_30day_precip_pct.thumb.webp",
+    "w": 1600,
+    "h": 1223,
+    "region": "europe_black_sea",
+    "window": 30,
+    "var": "precip",
+    "title": "Europe and Black Sea: Precipitation, % of normal, last 30 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/europe_black_sea_30day_tmax_anom.webp",
+    "thumb": "img/weather/2026-12-17/europe_black_sea_30day_tmax_anom.thumb.webp",
+    "w": 1600,
+    "h": 1223,
+    "region": "europe_black_sea",
+    "window": 30,
+    "var": "tmax",
+    "title": "Europe and Black Sea: Max temperature vs normal (\u00b0F), last 30 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/europe_black_sea_30day_tmin_anom.webp",
+    "thumb": "img/weather/2026-12-17/europe_black_sea_30day_tmin_anom.thumb.webp",
+    "w": 1600,
+    "h": 1223,
+    "region": "europe_black_sea",
+    "window": 30,
+    "var": "tmin",
+    "title": "Europe and Black Sea: Min temperature vs normal (\u00b0F), last 30 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/europe_black_sea_60day_precip_pct.webp",
+    "thumb": "img/weather/2026-12-17/europe_black_sea_60day_precip_pct.thumb.webp",
+    "w": 1600,
+    "h": 1223,
+    "region": "europe_black_sea",
+    "window": 60,
+    "var": "precip",
+    "title": "Europe and Black Sea: Precipitation, % of normal, last 60 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/europe_black_sea_60day_tmax_anom.webp",
+    "thumb": "img/weather/2026-12-17/europe_black_sea_60day_tmax_anom.thumb.webp",
+    "w": 1600,
+    "h": 1223,
+    "region": "europe_black_sea",
+    "window": 60,
+    "var": "tmax",
+    "title": "Europe and Black Sea: Max temperature vs normal (\u00b0F), last 60 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/europe_black_sea_60day_tmin_anom.webp",
+    "thumb": "img/weather/2026-12-17/europe_black_sea_60day_tmin_anom.thumb.webp",
+    "w": 1600,
+    "h": 1223,
+    "region": "europe_black_sea",
+    "window": 60,
+    "var": "tmin",
+    "title": "Europe and Black Sea: Min temperature vs normal (\u00b0F), last 60 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/global_15day_precip_pct.webp",
+    "thumb": "img/weather/2026-12-17/global_15day_precip_pct.thumb.webp",
+    "w": 1600,
+    "h": 1055,
+    "region": "global",
+    "window": 15,
+    "var": "precip",
+    "title": "World: Precipitation, % of normal, last 15 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/global_15day_tmax_anom.webp",
+    "thumb": "img/weather/2026-12-17/global_15day_tmax_anom.thumb.webp",
+    "w": 1600,
+    "h": 1055,
+    "region": "global",
+    "window": 15,
+    "var": "tmax",
+    "title": "World: Max temperature vs normal (\u00b0F), last 15 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/global_15day_tmin_anom.webp",
+    "thumb": "img/weather/2026-12-17/global_15day_tmin_anom.thumb.webp",
+    "w": 1600,
+    "h": 1055,
+    "region": "global",
+    "window": 15,
+    "var": "tmin",
+    "title": "World: Min temperature vs normal (\u00b0F), last 15 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/global_30day_precip_pct.webp",
+    "thumb": "img/weather/2026-12-17/global_30day_precip_pct.thumb.webp",
+    "w": 1600,
+    "h": 1055,
+    "region": "global",
+    "window": 30,
+    "var": "precip",
+    "title": "World: Precipitation, % of normal, last 30 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/global_30day_tmax_anom.webp",
+    "thumb": "img/weather/2026-12-17/global_30day_tmax_anom.thumb.webp",
+    "w": 1600,
+    "h": 1055,
+    "region": "global",
+    "window": 30,
+    "var": "tmax",
+    "title": "World: Max temperature vs normal (\u00b0F), last 30 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/global_30day_tmin_anom.webp",
+    "thumb": "img/weather/2026-12-17/global_30day_tmin_anom.thumb.webp",
+    "w": 1600,
+    "h": 1055,
+    "region": "global",
+    "window": 30,
+    "var": "tmin",
+    "title": "World: Min temperature vs normal (\u00b0F), last 30 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/global_60day_precip_pct.webp",
+    "thumb": "img/weather/2026-12-17/global_60day_precip_pct.thumb.webp",
+    "w": 1600,
+    "h": 1055,
+    "region": "global",
+    "window": 60,
+    "var": "precip",
+    "title": "World: Precipitation, % of normal, last 60 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/global_60day_tmax_anom.webp",
+    "thumb": "img/weather/2026-12-17/global_60day_tmax_anom.thumb.webp",
+    "w": 1600,
+    "h": 1055,
+    "region": "global",
+    "window": 60,
+    "var": "tmax",
+    "title": "World: Max temperature vs normal (\u00b0F), last 60 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/global_60day_tmin_anom.webp",
+    "thumb": "img/weather/2026-12-17/global_60day_tmin_anom.thumb.webp",
+    "w": 1600,
+    "h": 1055,
+    "region": "global",
+    "window": 60,
+    "var": "tmin",
+    "title": "World: Min temperature vs normal (\u00b0F), last 60 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/india_15day_precip_pct.webp",
+    "thumb": "img/weather/2026-12-17/india_15day_precip_pct.thumb.webp",
+    "w": 1335,
+    "h": 1343,
+    "region": "india",
+    "window": 15,
+    "var": "precip",
+    "title": "India: Precipitation, % of normal, last 15 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/india_15day_tmax_anom.webp",
+    "thumb": "img/weather/2026-12-17/india_15day_tmax_anom.thumb.webp",
+    "w": 1335,
+    "h": 1343,
+    "region": "india",
+    "window": 15,
+    "var": "tmax",
+    "title": "India: Max temperature vs normal (\u00b0F), last 15 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/india_15day_tmin_anom.webp",
+    "thumb": "img/weather/2026-12-17/india_15day_tmin_anom.thumb.webp",
+    "w": 1335,
+    "h": 1343,
+    "region": "india",
+    "window": 15,
+    "var": "tmin",
+    "title": "India: Min temperature vs normal (\u00b0F), last 15 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/india_30day_precip_pct.webp",
+    "thumb": "img/weather/2026-12-17/india_30day_precip_pct.thumb.webp",
+    "w": 1335,
+    "h": 1343,
+    "region": "india",
+    "window": 30,
+    "var": "precip",
+    "title": "India: Precipitation, % of normal, last 30 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/india_30day_tmax_anom.webp",
+    "thumb": "img/weather/2026-12-17/india_30day_tmax_anom.thumb.webp",
+    "w": 1335,
+    "h": 1343,
+    "region": "india",
+    "window": 30,
+    "var": "tmax",
+    "title": "India: Max temperature vs normal (\u00b0F), last 30 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/india_30day_tmin_anom.webp",
+    "thumb": "img/weather/2026-12-17/india_30day_tmin_anom.thumb.webp",
+    "w": 1335,
+    "h": 1343,
+    "region": "india",
+    "window": 30,
+    "var": "tmin",
+    "title": "India: Min temperature vs normal (\u00b0F), last 30 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/india_60day_precip_pct.webp",
+    "thumb": "img/weather/2026-12-17/india_60day_precip_pct.thumb.webp",
+    "w": 1335,
+    "h": 1343,
+    "region": "india",
+    "window": 60,
+    "var": "precip",
+    "title": "India: Precipitation, % of normal, last 60 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/india_60day_tmax_anom.webp",
+    "thumb": "img/weather/2026-12-17/india_60day_tmax_anom.thumb.webp",
+    "w": 1335,
+    "h": 1343,
+    "region": "india",
+    "window": 60,
+    "var": "tmax",
+    "title": "India: Max temperature vs normal (\u00b0F), last 60 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/india_60day_tmin_anom.webp",
+    "thumb": "img/weather/2026-12-17/india_60day_tmin_anom.thumb.webp",
+    "w": 1335,
+    "h": 1343,
+    "region": "india",
+    "window": 60,
+    "var": "tmin",
+    "title": "India: Min temperature vs normal (\u00b0F), last 60 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/north_africa_15day_precip_pct.webp",
+    "thumb": "img/weather/2026-12-17/north_africa_15day_precip_pct.thumb.webp",
+    "w": 1600,
+    "h": 959,
+    "region": "north_africa",
+    "window": 15,
+    "var": "precip",
+    "title": "North Africa: Precipitation, % of normal, last 15 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/north_africa_15day_tmax_anom.webp",
+    "thumb": "img/weather/2026-12-17/north_africa_15day_tmax_anom.thumb.webp",
+    "w": 1600,
+    "h": 959,
+    "region": "north_africa",
+    "window": 15,
+    "var": "tmax",
+    "title": "North Africa: Max temperature vs normal (\u00b0F), last 15 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/north_africa_15day_tmin_anom.webp",
+    "thumb": "img/weather/2026-12-17/north_africa_15day_tmin_anom.thumb.webp",
+    "w": 1600,
+    "h": 959,
+    "region": "north_africa",
+    "window": 15,
+    "var": "tmin",
+    "title": "North Africa: Min temperature vs normal (\u00b0F), last 15 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/north_africa_30day_precip_pct.webp",
+    "thumb": "img/weather/2026-12-17/north_africa_30day_precip_pct.thumb.webp",
+    "w": 1600,
+    "h": 959,
+    "region": "north_africa",
+    "window": 30,
+    "var": "precip",
+    "title": "North Africa: Precipitation, % of normal, last 30 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/north_africa_30day_tmax_anom.webp",
+    "thumb": "img/weather/2026-12-17/north_africa_30day_tmax_anom.thumb.webp",
+    "w": 1600,
+    "h": 959,
+    "region": "north_africa",
+    "window": 30,
+    "var": "tmax",
+    "title": "North Africa: Max temperature vs normal (\u00b0F), last 30 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/north_africa_30day_tmin_anom.webp",
+    "thumb": "img/weather/2026-12-17/north_africa_30day_tmin_anom.thumb.webp",
+    "w": 1600,
+    "h": 959,
+    "region": "north_africa",
+    "window": 30,
+    "var": "tmin",
+    "title": "North Africa: Min temperature vs normal (\u00b0F), last 30 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/north_africa_60day_precip_pct.webp",
+    "thumb": "img/weather/2026-12-17/north_africa_60day_precip_pct.thumb.webp",
+    "w": 1600,
+    "h": 959,
+    "region": "north_africa",
+    "window": 60,
+    "var": "precip",
+    "title": "North Africa: Precipitation, % of normal, last 60 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/north_africa_60day_tmax_anom.webp",
+    "thumb": "img/weather/2026-12-17/north_africa_60day_tmax_anom.thumb.webp",
+    "w": 1600,
+    "h": 959,
+    "region": "north_africa",
+    "window": 60,
+    "var": "tmax",
+    "title": "North Africa: Max temperature vs normal (\u00b0F), last 60 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/north_africa_60day_tmin_anom.webp",
+    "thumb": "img/weather/2026-12-17/north_africa_60day_tmin_anom.thumb.webp",
+    "w": 1600,
+    "h": 959,
+    "region": "north_africa",
+    "window": 60,
+    "var": "tmin",
+    "title": "North Africa: Min temperature vs normal (\u00b0F), last 60 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/north_america_15day_precip_pct.webp",
+    "thumb": "img/weather/2026-12-17/north_america_15day_precip_pct.thumb.webp",
+    "w": 1420,
+    "h": 1343,
+    "region": "north_america",
+    "window": 15,
+    "var": "precip",
+    "title": "North America: Precipitation, % of normal, last 15 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/north_america_15day_tmax_anom.webp",
+    "thumb": "img/weather/2026-12-17/north_america_15day_tmax_anom.thumb.webp",
+    "w": 1420,
+    "h": 1343,
+    "region": "north_america",
+    "window": 15,
+    "var": "tmax",
+    "title": "North America: Max temperature vs normal (\u00b0F), last 15 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/north_america_15day_tmin_anom.webp",
+    "thumb": "img/weather/2026-12-17/north_america_15day_tmin_anom.thumb.webp",
+    "w": 1420,
+    "h": 1343,
+    "region": "north_america",
+    "window": 15,
+    "var": "tmin",
+    "title": "North America: Min temperature vs normal (\u00b0F), last 15 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/north_america_30day_precip_pct.webp",
+    "thumb": "img/weather/2026-12-17/north_america_30day_precip_pct.thumb.webp",
+    "w": 1420,
+    "h": 1343,
+    "region": "north_america",
+    "window": 30,
+    "var": "precip",
+    "title": "North America: Precipitation, % of normal, last 30 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/north_america_30day_tmax_anom.webp",
+    "thumb": "img/weather/2026-12-17/north_america_30day_tmax_anom.thumb.webp",
+    "w": 1420,
+    "h": 1343,
+    "region": "north_america",
+    "window": 30,
+    "var": "tmax",
+    "title": "North America: Max temperature vs normal (\u00b0F), last 30 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/north_america_30day_tmin_anom.webp",
+    "thumb": "img/weather/2026-12-17/north_america_30day_tmin_anom.thumb.webp",
+    "w": 1420,
+    "h": 1343,
+    "region": "north_america",
+    "window": 30,
+    "var": "tmin",
+    "title": "North America: Min temperature vs normal (\u00b0F), last 30 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/north_america_60day_precip_pct.webp",
+    "thumb": "img/weather/2026-12-17/north_america_60day_precip_pct.thumb.webp",
+    "w": 1420,
+    "h": 1343,
+    "region": "north_america",
+    "window": 60,
+    "var": "precip",
+    "title": "North America: Precipitation, % of normal, last 60 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/north_america_60day_tmax_anom.webp",
+    "thumb": "img/weather/2026-12-17/north_america_60day_tmax_anom.thumb.webp",
+    "w": 1420,
+    "h": 1343,
+    "region": "north_america",
+    "window": 60,
+    "var": "tmax",
+    "title": "North America: Max temperature vs normal (\u00b0F), last 60 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/north_america_60day_tmin_anom.webp",
+    "thumb": "img/weather/2026-12-17/north_america_60day_tmin_anom.thumb.webp",
+    "w": 1420,
+    "h": 1343,
+    "region": "north_america",
+    "window": 60,
+    "var": "tmin",
+    "title": "North America: Min temperature vs normal (\u00b0F), last 60 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/russia_kazakhstan_15day_precip_pct.webp",
+    "thumb": "img/weather/2026-12-17/russia_kazakhstan_15day_precip_pct.thumb.webp",
+    "w": 1600,
+    "h": 1110,
+    "region": "russia_kazakhstan",
+    "window": 15,
+    "var": "precip",
+    "title": "Russia and Kazakhstan: Precipitation, % of normal, last 15 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/russia_kazakhstan_15day_tmax_anom.webp",
+    "thumb": "img/weather/2026-12-17/russia_kazakhstan_15day_tmax_anom.thumb.webp",
+    "w": 1600,
+    "h": 1110,
+    "region": "russia_kazakhstan",
+    "window": 15,
+    "var": "tmax",
+    "title": "Russia and Kazakhstan: Max temperature vs normal (\u00b0F), last 15 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/russia_kazakhstan_15day_tmin_anom.webp",
+    "thumb": "img/weather/2026-12-17/russia_kazakhstan_15day_tmin_anom.thumb.webp",
+    "w": 1600,
+    "h": 1110,
+    "region": "russia_kazakhstan",
+    "window": 15,
+    "var": "tmin",
+    "title": "Russia and Kazakhstan: Min temperature vs normal (\u00b0F), last 15 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/russia_kazakhstan_30day_precip_pct.webp",
+    "thumb": "img/weather/2026-12-17/russia_kazakhstan_30day_precip_pct.thumb.webp",
+    "w": 1600,
+    "h": 1110,
+    "region": "russia_kazakhstan",
+    "window": 30,
+    "var": "precip",
+    "title": "Russia and Kazakhstan: Precipitation, % of normal, last 30 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/russia_kazakhstan_30day_tmax_anom.webp",
+    "thumb": "img/weather/2026-12-17/russia_kazakhstan_30day_tmax_anom.thumb.webp",
+    "w": 1600,
+    "h": 1110,
+    "region": "russia_kazakhstan",
+    "window": 30,
+    "var": "tmax",
+    "title": "Russia and Kazakhstan: Max temperature vs normal (\u00b0F), last 30 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/russia_kazakhstan_30day_tmin_anom.webp",
+    "thumb": "img/weather/2026-12-17/russia_kazakhstan_30day_tmin_anom.thumb.webp",
+    "w": 1600,
+    "h": 1110,
+    "region": "russia_kazakhstan",
+    "window": 30,
+    "var": "tmin",
+    "title": "Russia and Kazakhstan: Min temperature vs normal (\u00b0F), last 30 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/russia_kazakhstan_60day_precip_pct.webp",
+    "thumb": "img/weather/2026-12-17/russia_kazakhstan_60day_precip_pct.thumb.webp",
+    "w": 1600,
+    "h": 1110,
+    "region": "russia_kazakhstan",
+    "window": 60,
+    "var": "precip",
+    "title": "Russia and Kazakhstan: Precipitation, % of normal, last 60 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/russia_kazakhstan_60day_tmax_anom.webp",
+    "thumb": "img/weather/2026-12-17/russia_kazakhstan_60day_tmax_anom.thumb.webp",
+    "w": 1600,
+    "h": 1110,
+    "region": "russia_kazakhstan",
+    "window": 60,
+    "var": "tmax",
+    "title": "Russia and Kazakhstan: Max temperature vs normal (\u00b0F), last 60 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/russia_kazakhstan_60day_tmin_anom.webp",
+    "thumb": "img/weather/2026-12-17/russia_kazakhstan_60day_tmin_anom.thumb.webp",
+    "w": 1600,
+    "h": 1110,
+    "region": "russia_kazakhstan",
+    "window": 60,
+    "var": "tmin",
+    "title": "Russia and Kazakhstan: Min temperature vs normal (\u00b0F), last 60 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/south_africa_15day_precip_pct.webp",
+    "thumb": "img/weather/2026-12-17/south_africa_15day_precip_pct.thumb.webp",
+    "w": 1338,
+    "h": 1343,
+    "region": "south_africa",
+    "window": 15,
+    "var": "precip",
+    "title": "South Africa: Precipitation, % of normal, last 15 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/south_africa_15day_tmax_anom.webp",
+    "thumb": "img/weather/2026-12-17/south_africa_15day_tmax_anom.thumb.webp",
+    "w": 1338,
+    "h": 1343,
+    "region": "south_africa",
+    "window": 15,
+    "var": "tmax",
+    "title": "South Africa: Max temperature vs normal (\u00b0F), last 15 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/south_africa_15day_tmin_anom.webp",
+    "thumb": "img/weather/2026-12-17/south_africa_15day_tmin_anom.thumb.webp",
+    "w": 1338,
+    "h": 1343,
+    "region": "south_africa",
+    "window": 15,
+    "var": "tmin",
+    "title": "South Africa: Min temperature vs normal (\u00b0F), last 15 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/south_africa_30day_precip_pct.webp",
+    "thumb": "img/weather/2026-12-17/south_africa_30day_precip_pct.thumb.webp",
+    "w": 1338,
+    "h": 1343,
+    "region": "south_africa",
+    "window": 30,
+    "var": "precip",
+    "title": "South Africa: Precipitation, % of normal, last 30 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/south_africa_30day_tmax_anom.webp",
+    "thumb": "img/weather/2026-12-17/south_africa_30day_tmax_anom.thumb.webp",
+    "w": 1338,
+    "h": 1343,
+    "region": "south_africa",
+    "window": 30,
+    "var": "tmax",
+    "title": "South Africa: Max temperature vs normal (\u00b0F), last 30 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/south_africa_30day_tmin_anom.webp",
+    "thumb": "img/weather/2026-12-17/south_africa_30day_tmin_anom.thumb.webp",
+    "w": 1338,
+    "h": 1343,
+    "region": "south_africa",
+    "window": 30,
+    "var": "tmin",
+    "title": "South Africa: Min temperature vs normal (\u00b0F), last 30 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/south_africa_60day_precip_pct.webp",
+    "thumb": "img/weather/2026-12-17/south_africa_60day_precip_pct.thumb.webp",
+    "w": 1338,
+    "h": 1343,
+    "region": "south_africa",
+    "window": 60,
+    "var": "precip",
+    "title": "South Africa: Precipitation, % of normal, last 60 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/south_africa_60day_tmax_anom.webp",
+    "thumb": "img/weather/2026-12-17/south_africa_60day_tmax_anom.thumb.webp",
+    "w": 1338,
+    "h": 1343,
+    "region": "south_africa",
+    "window": 60,
+    "var": "tmax",
+    "title": "South Africa: Max temperature vs normal (\u00b0F), last 60 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/south_africa_60day_tmin_anom.webp",
+    "thumb": "img/weather/2026-12-17/south_africa_60day_tmin_anom.thumb.webp",
+    "w": 1338,
+    "h": 1343,
+    "region": "south_africa",
+    "window": 60,
+    "var": "tmin",
+    "title": "South Africa: Min temperature vs normal (\u00b0F), last 60 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/south_america_15day_precip_pct.webp",
+    "thumb": "img/weather/2026-12-17/south_america_15day_precip_pct.thumb.webp",
+    "w": 1335,
+    "h": 1343,
+    "region": "south_america",
+    "window": 15,
+    "var": "precip",
+    "title": "South America: Precipitation, % of normal, last 15 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/south_america_15day_tmax_anom.webp",
+    "thumb": "img/weather/2026-12-17/south_america_15day_tmax_anom.thumb.webp",
+    "w": 1471,
+    "h": 1343,
+    "region": "south_america",
+    "window": 15,
+    "var": "tmax",
+    "title": "South America: Max temperature vs normal (\u00b0F), last 15 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/south_america_15day_tmin_anom.webp",
+    "thumb": "img/weather/2026-12-17/south_america_15day_tmin_anom.thumb.webp",
+    "w": 1455,
+    "h": 1343,
+    "region": "south_america",
+    "window": 15,
+    "var": "tmin",
+    "title": "South America: Min temperature vs normal (\u00b0F), last 15 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/south_america_30day_precip_pct.webp",
+    "thumb": "img/weather/2026-12-17/south_america_30day_precip_pct.thumb.webp",
+    "w": 1335,
+    "h": 1343,
+    "region": "south_america",
+    "window": 30,
+    "var": "precip",
+    "title": "South America: Precipitation, % of normal, last 30 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/south_america_30day_tmax_anom.webp",
+    "thumb": "img/weather/2026-12-17/south_america_30day_tmax_anom.thumb.webp",
+    "w": 1471,
+    "h": 1343,
+    "region": "south_america",
+    "window": 30,
+    "var": "tmax",
+    "title": "South America: Max temperature vs normal (\u00b0F), last 30 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/south_america_30day_tmin_anom.webp",
+    "thumb": "img/weather/2026-12-17/south_america_30day_tmin_anom.thumb.webp",
+    "w": 1455,
+    "h": 1343,
+    "region": "south_america",
+    "window": 30,
+    "var": "tmin",
+    "title": "South America: Min temperature vs normal (\u00b0F), last 30 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/south_america_60day_precip_pct.webp",
+    "thumb": "img/weather/2026-12-17/south_america_60day_precip_pct.thumb.webp",
+    "w": 1335,
+    "h": 1343,
+    "region": "south_america",
+    "window": 60,
+    "var": "precip",
+    "title": "South America: Precipitation, % of normal, last 60 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/south_america_60day_tmax_anom.webp",
+    "thumb": "img/weather/2026-12-17/south_america_60day_tmax_anom.thumb.webp",
+    "w": 1471,
+    "h": 1343,
+    "region": "south_america",
+    "window": 60,
+    "var": "tmax",
+    "title": "South America: Max temperature vs normal (\u00b0F), last 60 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/south_america_60day_tmin_anom.webp",
+    "thumb": "img/weather/2026-12-17/south_america_60day_tmin_anom.thumb.webp",
+    "w": 1455,
+    "h": 1343,
+    "region": "south_america",
+    "window": 60,
+    "var": "tmin",
+    "title": "South America: Min temperature vs normal (\u00b0F), last 60 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/southeast_asia_15day_precip_pct.webp",
+    "thumb": "img/weather/2026-12-17/southeast_asia_15day_precip_pct.thumb.webp",
+    "w": 1335,
+    "h": 1343,
+    "region": "southeast_asia",
+    "window": 15,
+    "var": "precip",
+    "title": "Southeast Asia: Precipitation, % of normal, last 15 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/southeast_asia_15day_tmax_anom.webp",
+    "thumb": "img/weather/2026-12-17/southeast_asia_15day_tmax_anom.thumb.webp",
+    "w": 1335,
+    "h": 1343,
+    "region": "southeast_asia",
+    "window": 15,
+    "var": "tmax",
+    "title": "Southeast Asia: Max temperature vs normal (\u00b0F), last 15 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/southeast_asia_15day_tmin_anom.webp",
+    "thumb": "img/weather/2026-12-17/southeast_asia_15day_tmin_anom.thumb.webp",
+    "w": 1335,
+    "h": 1343,
+    "region": "southeast_asia",
+    "window": 15,
+    "var": "tmin",
+    "title": "Southeast Asia: Min temperature vs normal (\u00b0F), last 15 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/southeast_asia_30day_precip_pct.webp",
+    "thumb": "img/weather/2026-12-17/southeast_asia_30day_precip_pct.thumb.webp",
+    "w": 1335,
+    "h": 1343,
+    "region": "southeast_asia",
+    "window": 30,
+    "var": "precip",
+    "title": "Southeast Asia: Precipitation, % of normal, last 30 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/southeast_asia_30day_tmax_anom.webp",
+    "thumb": "img/weather/2026-12-17/southeast_asia_30day_tmax_anom.thumb.webp",
+    "w": 1335,
+    "h": 1343,
+    "region": "southeast_asia",
+    "window": 30,
+    "var": "tmax",
+    "title": "Southeast Asia: Max temperature vs normal (\u00b0F), last 30 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/southeast_asia_30day_tmin_anom.webp",
+    "thumb": "img/weather/2026-12-17/southeast_asia_30day_tmin_anom.thumb.webp",
+    "w": 1335,
+    "h": 1343,
+    "region": "southeast_asia",
+    "window": 30,
+    "var": "tmin",
+    "title": "Southeast Asia: Min temperature vs normal (\u00b0F), last 30 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/southeast_asia_60day_precip_pct.webp",
+    "thumb": "img/weather/2026-12-17/southeast_asia_60day_precip_pct.thumb.webp",
+    "w": 1335,
+    "h": 1343,
+    "region": "southeast_asia",
+    "window": 60,
+    "var": "precip",
+    "title": "Southeast Asia: Precipitation, % of normal, last 60 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/southeast_asia_60day_tmax_anom.webp",
+    "thumb": "img/weather/2026-12-17/southeast_asia_60day_tmax_anom.thumb.webp",
+    "w": 1335,
+    "h": 1343,
+    "region": "southeast_asia",
+    "window": 60,
+    "var": "tmax",
+    "title": "Southeast Asia: Max temperature vs normal (\u00b0F), last 60 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/southeast_asia_60day_tmin_anom.webp",
+    "thumb": "img/weather/2026-12-17/southeast_asia_60day_tmin_anom.thumb.webp",
+    "w": 1335,
+    "h": 1343,
+    "region": "southeast_asia",
+    "window": 60,
+    "var": "tmin",
+    "title": "Southeast Asia: Min temperature vs normal (\u00b0F), last 60 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/ukraine_15day_precip_pct.webp",
+    "thumb": "img/weather/2026-12-17/ukraine_15day_precip_pct.thumb.webp",
+    "w": 1600,
+    "h": 1337,
+    "region": "ukraine",
+    "window": 15,
+    "var": "precip",
+    "title": "Ukraine: Precipitation, % of normal, last 15 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/ukraine_15day_tmax_anom.webp",
+    "thumb": "img/weather/2026-12-17/ukraine_15day_tmax_anom.thumb.webp",
+    "w": 1600,
+    "h": 1337,
+    "region": "ukraine",
+    "window": 15,
+    "var": "tmax",
+    "title": "Ukraine: Max temperature vs normal (\u00b0F), last 15 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/ukraine_15day_tmin_anom.webp",
+    "thumb": "img/weather/2026-12-17/ukraine_15day_tmin_anom.thumb.webp",
+    "w": 1600,
+    "h": 1337,
+    "region": "ukraine",
+    "window": 15,
+    "var": "tmin",
+    "title": "Ukraine: Min temperature vs normal (\u00b0F), last 15 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/ukraine_30day_precip_pct.webp",
+    "thumb": "img/weather/2026-12-17/ukraine_30day_precip_pct.thumb.webp",
+    "w": 1600,
+    "h": 1337,
+    "region": "ukraine",
+    "window": 30,
+    "var": "precip",
+    "title": "Ukraine: Precipitation, % of normal, last 30 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/ukraine_30day_tmax_anom.webp",
+    "thumb": "img/weather/2026-12-17/ukraine_30day_tmax_anom.thumb.webp",
+    "w": 1600,
+    "h": 1337,
+    "region": "ukraine",
+    "window": 30,
+    "var": "tmax",
+    "title": "Ukraine: Max temperature vs normal (\u00b0F), last 30 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/ukraine_30day_tmin_anom.webp",
+    "thumb": "img/weather/2026-12-17/ukraine_30day_tmin_anom.thumb.webp",
+    "w": 1600,
+    "h": 1337,
+    "region": "ukraine",
+    "window": 30,
+    "var": "tmin",
+    "title": "Ukraine: Min temperature vs normal (\u00b0F), last 30 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/ukraine_60day_precip_pct.webp",
+    "thumb": "img/weather/2026-12-17/ukraine_60day_precip_pct.thumb.webp",
+    "w": 1600,
+    "h": 1337,
+    "region": "ukraine",
+    "window": 60,
+    "var": "precip",
+    "title": "Ukraine: Precipitation, % of normal, last 60 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/ukraine_60day_tmax_anom.webp",
+    "thumb": "img/weather/2026-12-17/ukraine_60day_tmax_anom.thumb.webp",
+    "w": 1600,
+    "h": 1337,
+    "region": "ukraine",
+    "window": 60,
+    "var": "tmax",
+    "title": "Ukraine: Max temperature vs normal (\u00b0F), last 60 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/ukraine_60day_tmin_anom.webp",
+    "thumb": "img/weather/2026-12-17/ukraine_60day_tmin_anom.thumb.webp",
+    "w": 1600,
+    "h": 1337,
+    "region": "ukraine",
+    "window": 60,
+    "var": "tmin",
+    "title": "Ukraine: Min temperature vs normal (\u00b0F), last 60 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/united_states_15day_precip_pct.webp",
+    "thumb": "img/weather/2026-12-17/united_states_15day_precip_pct.thumb.webp",
+    "w": 1600,
+    "h": 1150,
+    "region": "united_states",
+    "window": 15,
+    "var": "precip",
+    "title": "United States: Precipitation, % of normal, last 15 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/united_states_15day_tmax_anom.webp",
+    "thumb": "img/weather/2026-12-17/united_states_15day_tmax_anom.thumb.webp",
+    "w": 1600,
+    "h": 1150,
+    "region": "united_states",
+    "window": 15,
+    "var": "tmax",
+    "title": "United States: Max temperature vs normal (\u00b0F), last 15 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/united_states_15day_tmin_anom.webp",
+    "thumb": "img/weather/2026-12-17/united_states_15day_tmin_anom.thumb.webp",
+    "w": 1600,
+    "h": 1150,
+    "region": "united_states",
+    "window": 15,
+    "var": "tmin",
+    "title": "United States: Min temperature vs normal (\u00b0F), last 15 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/united_states_30day_precip_pct.webp",
+    "thumb": "img/weather/2026-12-17/united_states_30day_precip_pct.thumb.webp",
+    "w": 1600,
+    "h": 1150,
+    "region": "united_states",
+    "window": 30,
+    "var": "precip",
+    "title": "United States: Precipitation, % of normal, last 30 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/united_states_30day_tmax_anom.webp",
+    "thumb": "img/weather/2026-12-17/united_states_30day_tmax_anom.thumb.webp",
+    "w": 1600,
+    "h": 1150,
+    "region": "united_states",
+    "window": 30,
+    "var": "tmax",
+    "title": "United States: Max temperature vs normal (\u00b0F), last 30 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/united_states_30day_tmin_anom.webp",
+    "thumb": "img/weather/2026-12-17/united_states_30day_tmin_anom.thumb.webp",
+    "w": 1600,
+    "h": 1150,
+    "region": "united_states",
+    "window": 30,
+    "var": "tmin",
+    "title": "United States: Min temperature vs normal (\u00b0F), last 30 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/united_states_60day_precip_pct.webp",
+    "thumb": "img/weather/2026-12-17/united_states_60day_precip_pct.thumb.webp",
+    "w": 1600,
+    "h": 1150,
+    "region": "united_states",
+    "window": 60,
+    "var": "precip",
+    "title": "United States: Precipitation, % of normal, last 60 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/united_states_60day_tmax_anom.webp",
+    "thumb": "img/weather/2026-12-17/united_states_60day_tmax_anom.thumb.webp",
+    "w": 1600,
+    "h": 1150,
+    "region": "united_states",
+    "window": 60,
+    "var": "tmax",
+    "title": "United States: Max temperature vs normal (\u00b0F), last 60 days to 2026-12-17"
+   },
+   {
+    "src": "img/weather/2026-12-17/united_states_60day_tmin_anom.webp",
+    "thumb": "img/weather/2026-12-17/united_states_60day_tmin_anom.thumb.webp",
+    "w": 1600,
+    "h": 1150,
+    "region": "united_states",
+    "window": 60,
+    "var": "tmin",
+    "title": "United States: Min temperature vs normal (\u00b0F), last 60 days to 2026-12-17"
    }
   ]
  },
