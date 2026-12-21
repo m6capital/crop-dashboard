@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-20 22:34 UTC",
+ "updated_utc": "2026-12-21 19:34 UTC",
  "order": [
   "Global",
   "United States",
@@ -3990,6 +3990,149 @@
      "Australia"
     ]
    }
+  ],
+  "2026-12-20": [
+   {
+    "src": "img/soil/2026-12-20/global.webp",
+    "thumb": "img/soil/2026-12-20/global.thumb.webp",
+    "w": 2000,
+    "h": 1094,
+    "region": "global",
+    "title": "World: soil moisture vs normal, 2026-12-20",
+    "countries": [
+     "Global",
+     "United States",
+     "Canada",
+     "Mexico",
+     "Argentina",
+     "Brazil",
+     "Paraguay",
+     "Uruguay",
+     "Bolivia",
+     "South America",
+     "European Union",
+     "United Kingdom",
+     "Ukraine",
+     "Russia",
+     "North Africa",
+     "South Africa",
+     "China",
+     "India",
+     "Australia",
+     "Malaysia",
+     "Indonesia",
+     "Southeast Asia"
+    ]
+   },
+   {
+    "src": "img/soil/2026-12-20/north_america.webp",
+    "thumb": "img/soil/2026-12-20/north_america.thumb.webp",
+    "w": 2000,
+    "h": 1286,
+    "region": "north_america",
+    "title": "North America: soil moisture vs normal, 2026-12-20",
+    "countries": [
+     "United States",
+     "Canada",
+     "Mexico"
+    ]
+   },
+   {
+    "src": "img/soil/2026-12-20/south_america.webp",
+    "thumb": "img/soil/2026-12-20/south_america.thumb.webp",
+    "w": 1873,
+    "h": 2000,
+    "region": "south_america",
+    "title": "South America: soil moisture vs normal, 2026-12-20",
+    "countries": [
+     "Argentina",
+     "Brazil",
+     "Paraguay",
+     "Uruguay",
+     "Bolivia",
+     "South America"
+    ]
+   },
+   {
+    "src": "img/soil/2026-12-20/europe_black_sea.webp",
+    "thumb": "img/soil/2026-12-20/europe_black_sea.thumb.webp",
+    "w": 2000,
+    "h": 1386,
+    "region": "europe_black_sea",
+    "title": "Europe and Black Sea: soil moisture vs normal, 2026-12-20",
+    "countries": [
+     "European Union",
+     "United Kingdom",
+     "Ukraine",
+     "Russia"
+    ]
+   },
+   {
+    "src": "img/soil/2026-12-20/russia_kazakhstan.webp",
+    "thumb": "img/soil/2026-12-20/russia_kazakhstan.thumb.webp",
+    "w": 2000,
+    "h": 999,
+    "region": "russia_kazakhstan",
+    "title": "Russia and Kazakhstan: soil moisture vs normal, 2026-12-20",
+    "countries": [
+     "Russia"
+    ]
+   },
+   {
+    "src": "img/soil/2026-12-20/north_africa.webp",
+    "thumb": "img/soil/2026-12-20/north_africa.thumb.webp",
+    "w": 2000,
+    "h": 1303,
+    "region": "north_africa",
+    "title": "North Africa: soil moisture vs normal, 2026-12-20",
+    "countries": [
+     "North Africa"
+    ]
+   },
+   {
+    "src": "img/soil/2026-12-20/south_africa.webp",
+    "thumb": "img/soil/2026-12-20/south_africa.thumb.webp",
+    "w": 2000,
+    "h": 1574,
+    "region": "south_africa",
+    "title": "South Africa: soil moisture vs normal, 2026-12-20",
+    "countries": [
+     "South Africa"
+    ]
+   },
+   {
+    "src": "img/soil/2026-12-20/china.webp",
+    "thumb": "img/soil/2026-12-20/china.thumb.webp",
+    "w": 2000,
+    "h": 1699,
+    "region": "china",
+    "title": "China: soil moisture vs normal, 2026-12-20",
+    "countries": [
+     "China"
+    ]
+   },
+   {
+    "src": "img/soil/2026-12-20/india.webp",
+    "thumb": "img/soil/2026-12-20/india.thumb.webp",
+    "w": 1747,
+    "h": 2000,
+    "region": "india",
+    "title": "India: soil moisture vs normal, 2026-12-20",
+    "countries": [
+     "India"
+    ]
+   },
+   {
+    "src": "img/soil/2026-12-20/australia.webp",
+    "thumb": "img/soil/2026-12-20/australia.thumb.webp",
+    "w": 2000,
+    "h": 1247,
+    "region": "australia",
+    "title": "Australia: soil moisture vs normal, 2026-12-20",
+    "countries": [
+     "Australia"
+    ]
+   }
   ]
  },
  "watch": {
@@ -7740,7 +7883,6 @@
    ],
    "report_html": "reports/crop_moisture_watch_data_2026-12-13.html",
    "title": "Crop Moisture Watch Dec 14, using soil moisture data from Dec 13",
-   "pdf": "reports/crop_moisture_watch_2026-12-14_data_2026-12-13.pdf",
    "countries": [
     {
      "crop": "corn",
@@ -11369,6 +11511,525 @@
      "dry_pct_of_national": "0.0",
      "wet_pct_of_national": "100.0",
      "change_7d": "3.1",
+     "problem": "wet",
+     "concern": "Medium"
+    }
+   ]
+  },
+  "2026-12-20": {
+   "maps": [
+    {
+     "src": "img/watch/2026-12-20/top_concerns.webp",
+     "thumb": "img/watch/2026-12-20/top_concerns.thumb.webp",
+     "w": 2000,
+     "h": 1102,
+     "crop": "",
+     "title": "Top concerns: crops growing now, soil moisture 2026-12-20"
+    },
+    {
+     "src": "img/watch/2026-12-20/wheat.webp",
+     "thumb": "img/watch/2026-12-20/wheat.thumb.webp",
+     "w": 2000,
+     "h": 1094,
+     "crop": "wheat",
+     "title": "Wheat growing now: soil moisture vs normal, 2026-12-20"
+    },
+    {
+     "src": "img/watch/2026-12-20/corn.webp",
+     "thumb": "img/watch/2026-12-20/corn.thumb.webp",
+     "w": 2000,
+     "h": 1094,
+     "crop": "corn",
+     "title": "Corn growing now: soil moisture vs normal, 2026-12-20"
+    },
+    {
+     "src": "img/watch/2026-12-20/soybeans.webp",
+     "thumb": "img/watch/2026-12-20/soybeans.thumb.webp",
+     "w": 2000,
+     "h": 1094,
+     "crop": "soybeans",
+     "title": "Soybeans growing now: soil moisture vs normal, 2026-12-20"
+    },
+    {
+     "src": "img/watch/2026-12-20/oil_palm.webp",
+     "thumb": "img/watch/2026-12-20/oil_palm.thumb.webp",
+     "w": 2000,
+     "h": 1090,
+     "crop": "oil_palm",
+     "title": "Oil palm growing now: soil moisture vs normal, 2026-12-20"
+    },
+    {
+     "src": "img/watch/2026-12-20/top_concerns_in_10_days_map_2026-12-21.webp",
+     "thumb": "img/watch/2026-12-20/top_concerns_in_10_days_map_2026-12-21.thumb.webp",
+     "w": 2000,
+     "h": 1102,
+     "crop": "",
+     "title": "Top concerns in 10 days map 2026-12-21"
+    }
+   ],
+   "report_html": "reports/crop_moisture_watch_data_2026-12-20.html",
+   "title": "Crop Moisture Watch Dec 21, using soil moisture data from Dec 20",
+   "pdf": "reports/crop_moisture_watch_2026-12-21_data_2026-12-20.pdf",
+   "countries": [
+    {
+     "crop": "corn",
+     "country": "Argentina",
+     "stage": "Flowering / grain fill",
+     "season": "Early and late corn",
+     "area_kha": "7733.9",
+     "share_of_national_pct": "100.0",
+     "percentile": "77.4",
+     "dry_pct_of_national": "6.2",
+     "wet_pct_of_national": "73.5",
+     "change_7d": "0.6",
+     "problem": "wet",
+     "concern": "Medium"
+    },
+    {
+     "crop": "corn",
+     "country": "Mexico",
+     "stage": "Harvest",
+     "season": "Spring-summer corn",
+     "area_kha": "6198.2",
+     "share_of_national_pct": "89.8",
+     "percentile": "49.7",
+     "dry_pct_of_national": "28.7",
+     "wet_pct_of_national": "29.9",
+     "change_7d": "-0.3",
+     "problem": "wet",
+     "concern": "Medium"
+    },
+    {
+     "crop": "corn",
+     "country": "Brazil",
+     "stage": "Flowering / grain fill",
+     "season": "1st (summer) crop",
+     "area_kha": "5194.9",
+     "share_of_national_pct": "28.7",
+     "percentile": "44.8",
+     "dry_pct_of_national": "13.6",
+     "wet_pct_of_national": "9.9",
+     "change_7d": "-1.2",
+     "problem": "dry",
+     "concern": "Medium"
+    },
+    {
+     "crop": "corn",
+     "country": "South Africa",
+     "stage": "Planting / early growth",
+     "season": "Summer corn",
+     "area_kha": "2874.4",
+     "share_of_national_pct": "100.0",
+     "percentile": "60.3",
+     "dry_pct_of_national": "5.1",
+     "wet_pct_of_national": "30.8",
+     "change_7d": "-4.4",
+     "problem": "",
+     "concern": "Low"
+    },
+    {
+     "crop": "corn",
+     "country": "Mexico",
+     "stage": "Vegetative",
+     "season": "Fall-winter corn",
+     "area_kha": "705.5",
+     "share_of_national_pct": "10.2",
+     "percentile": "53.4",
+     "dry_pct_of_national": "1.0",
+     "wet_pct_of_national": "1.1",
+     "change_7d": "-2.1",
+     "problem": "",
+     "concern": "Low"
+    },
+    {
+     "crop": "corn",
+     "country": "Bolivia",
+     "stage": "Vegetative",
+     "season": "Summer corn",
+     "area_kha": "204.9",
+     "share_of_national_pct": "46.8",
+     "percentile": "59.3",
+     "dry_pct_of_national": "8.1",
+     "wet_pct_of_national": "20.7",
+     "change_7d": "-3.2",
+     "problem": "",
+     "concern": "Low"
+    },
+    {
+     "crop": "corn",
+     "country": "Uruguay",
+     "stage": "Flowering / grain fill",
+     "season": "Summer corn",
+     "area_kha": "116.3",
+     "share_of_national_pct": "100.0",
+     "percentile": "13.5",
+     "dry_pct_of_national": "96.0",
+     "wet_pct_of_national": "0.7",
+     "change_7d": "-0.7",
+     "problem": "dry",
+     "concern": "High"
+    },
+    {
+     "crop": "corn",
+     "country": "Denmark",
+     "stage": "No calendar",
+     "season": "",
+     "area_kha": "5.1",
+     "share_of_national_pct": "100.0",
+     "percentile": "5.3",
+     "dry_pct_of_national": "94.4",
+     "wet_pct_of_national": "0.0",
+     "change_7d": "0.6",
+     "problem": "",
+     "concern": "Low"
+    },
+    {
+     "crop": "corn",
+     "country": "Sweden",
+     "stage": "No calendar",
+     "season": "",
+     "area_kha": "1.2",
+     "share_of_national_pct": "100.0",
+     "percentile": "14.7",
+     "dry_pct_of_national": "87.2",
+     "wet_pct_of_national": "7.4",
+     "change_7d": "-0.4",
+     "problem": "",
+     "concern": "Low"
+    },
+    {
+     "crop": "corn",
+     "country": "Luxembourg",
+     "stage": "No calendar",
+     "season": "",
+     "area_kha": "0.5",
+     "share_of_national_pct": "100.0",
+     "percentile": "70.3",
+     "dry_pct_of_national": "0.0",
+     "wet_pct_of_national": "100.0",
+     "change_7d": "0.0",
+     "problem": "",
+     "concern": "Low"
+    },
+    {
+     "crop": "corn",
+     "country": "Latvia",
+     "stage": "No calendar",
+     "season": "",
+     "area_kha": "0.1",
+     "share_of_national_pct": "100.0",
+     "percentile": "17.0",
+     "dry_pct_of_national": "63.8",
+     "wet_pct_of_national": "0.0",
+     "change_7d": "1.5",
+     "problem": "",
+     "concern": "Low"
+    },
+    {
+     "crop": "corn",
+     "country": "Estonia",
+     "stage": "No calendar",
+     "season": "",
+     "area_kha": "0.0",
+     "share_of_national_pct": "100.0",
+     "percentile": "18.4",
+     "dry_pct_of_national": "100.0",
+     "wet_pct_of_national": "0.0",
+     "change_7d": "-1.3",
+     "problem": "",
+     "concern": "Low"
+    },
+    {
+     "crop": "oil_palm",
+     "country": "Indonesia",
+     "stage": "Year-round",
+     "season": "Oil palm (year-round)",
+     "area_kha": "13031.6",
+     "share_of_national_pct": "100.0",
+     "percentile": "45.2",
+     "dry_pct_of_national": "42.2",
+     "wet_pct_of_national": "30.0",
+     "change_7d": "11.6",
+     "problem": "dry",
+     "concern": "Medium"
+    },
+    {
+     "crop": "oil_palm",
+     "country": "Malaysia",
+     "stage": "Year-round",
+     "season": "Oil palm (year-round)",
+     "area_kha": "4557.6",
+     "share_of_national_pct": "100.0",
+     "percentile": "31.4",
+     "dry_pct_of_national": "61.3",
+     "wet_pct_of_national": "22.0",
+     "change_7d": "-6.4",
+     "problem": "dry",
+     "concern": "Medium"
+    },
+    {
+     "crop": "soybeans",
+     "country": "Brazil",
+     "stage": "Flowering / grain fill",
+     "season": "Main crop; Main crop (early)",
+     "area_kha": "26177.9",
+     "share_of_national_pct": "70.3",
+     "percentile": "57.5",
+     "dry_pct_of_national": "21.4",
+     "wet_pct_of_national": "29.2",
+     "change_7d": "3.5",
+     "problem": "dry",
+     "concern": "Medium"
+    },
+    {
+     "crop": "soybeans",
+     "country": "Argentina",
+     "stage": "Planting / early growth",
+     "season": "1st and 2nd crop",
+     "area_kha": "16681.8",
+     "share_of_national_pct": "100.0",
+     "percentile": "74.9",
+     "dry_pct_of_national": "8.1",
+     "wet_pct_of_national": "68.8",
+     "change_7d": "0.3",
+     "problem": "wet",
+     "concern": "Low"
+    },
+    {
+     "crop": "soybeans",
+     "country": "Brazil",
+     "stage": "Planting / early growth",
+     "season": "Main crop (MATOPIBA); Main crop (late)",
+     "area_kha": "11049.6",
+     "share_of_national_pct": "29.7",
+     "percentile": "45.2",
+     "dry_pct_of_national": "14.3",
+     "wet_pct_of_national": "12.0",
+     "change_7d": "3.3",
+     "problem": "dry",
+     "concern": "Medium"
+    },
+    {
+     "crop": "soybeans",
+     "country": "Paraguay",
+     "stage": "Flowering / grain fill",
+     "season": "Main crop",
+     "area_kha": "3582.9",
+     "share_of_national_pct": "100.0",
+     "percentile": "94.8",
+     "dry_pct_of_national": "0.0",
+     "wet_pct_of_national": "94.4",
+     "change_7d": "2.6",
+     "problem": "wet",
+     "concern": "High"
+    },
+    {
+     "crop": "soybeans",
+     "country": "Bolivia",
+     "stage": "Planting / early growth",
+     "season": "Summer crop",
+     "area_kha": "1403.9",
+     "share_of_national_pct": "100.0",
+     "percentile": "61.3",
+     "dry_pct_of_national": "5.6",
+     "wet_pct_of_national": "49.1",
+     "change_7d": "3.1",
+     "problem": "wet",
+     "concern": "Low"
+    },
+    {
+     "crop": "soybeans",
+     "country": "Uruguay",
+     "stage": "Planting / early growth",
+     "season": "1st and 2nd crop",
+     "area_kha": "916.9",
+     "share_of_national_pct": "100.0",
+     "percentile": "12.7",
+     "dry_pct_of_national": "97.2",
+     "wet_pct_of_national": "0.0",
+     "change_7d": "-1.1",
+     "problem": "dry",
+     "concern": "High"
+    },
+    {
+     "crop": "wheat",
+     "country": "India",
+     "stage": "Planting / early growth",
+     "season": "Rabi wheat",
+     "area_kha": "30607.6",
+     "share_of_national_pct": "100.0",
+     "percentile": "60.8",
+     "dry_pct_of_national": "19.9",
+     "wet_pct_of_national": "45.7",
+     "change_7d": "-1.2",
+     "problem": "wet",
+     "concern": "Low"
+    },
+    {
+     "crop": "wheat",
+     "country": "Australia",
+     "stage": "Harvest",
+     "season": "Winter wheat",
+     "area_kha": "10062.7",
+     "share_of_national_pct": "92.4",
+     "percentile": "45.0",
+     "dry_pct_of_national": "23.3",
+     "wet_pct_of_national": "9.1",
+     "change_7d": "-1.7",
+     "problem": "",
+     "concern": "Low"
+    },
+    {
+     "crop": "wheat",
+     "country": "China",
+     "stage": "Vegetative",
+     "season": "Winter wheat (Huai and Yangtze)",
+     "area_kha": "7069.1",
+     "share_of_national_pct": "30.2",
+     "percentile": "64.1",
+     "dry_pct_of_national": "2.8",
+     "wet_pct_of_national": "15.7",
+     "change_7d": "1.3",
+     "problem": "",
+     "concern": "Low"
+    },
+    {
+     "crop": "wheat",
+     "country": "Argentina",
+     "stage": "Harvest",
+     "season": "Winter wheat",
+     "area_kha": "6392.1",
+     "share_of_national_pct": "100.0",
+     "percentile": "76.4",
+     "dry_pct_of_national": "6.8",
+     "wet_pct_of_national": "73.5",
+     "change_7d": "0.7",
+     "problem": "wet",
+     "concern": "High"
+    },
+    {
+     "crop": "wheat",
+     "country": "Morocco",
+     "stage": "Planting / early growth",
+     "season": "Rainfed wheat",
+     "area_kha": "2644.0",
+     "share_of_national_pct": "100.0",
+     "percentile": "21.7",
+     "dry_pct_of_national": "82.2",
+     "wet_pct_of_national": "2.5",
+     "change_7d": "1.0",
+     "problem": "dry",
+     "concern": "Medium"
+    },
+    {
+     "crop": "wheat",
+     "country": "Spain",
+     "stage": "Planting / early growth",
+     "season": "Mediterranean wheat",
+     "area_kha": "1914.6",
+     "share_of_national_pct": "100.0",
+     "percentile": "40.9",
+     "dry_pct_of_national": "29.9",
+     "wet_pct_of_national": "8.9",
+     "change_7d": "7.0",
+     "problem": "dry",
+     "concern": "Low"
+    },
+    {
+     "crop": "wheat",
+     "country": "Algeria",
+     "stage": "Planting / early growth",
+     "season": "Rainfed wheat",
+     "area_kha": "1759.0",
+     "share_of_national_pct": "100.0",
+     "percentile": "13.6",
+     "dry_pct_of_national": "90.1",
+     "wet_pct_of_national": "4.7",
+     "change_7d": "0.8",
+     "problem": "dry",
+     "concern": "High"
+    },
+    {
+     "crop": "wheat",
+     "country": "Italy",
+     "stage": "Planting / early growth",
+     "season": "Mediterranean wheat",
+     "area_kha": "1605.5",
+     "share_of_national_pct": "100.0",
+     "percentile": "36.3",
+     "dry_pct_of_national": "58.5",
+     "wet_pct_of_national": "17.3",
+     "change_7d": "1.6",
+     "problem": "dry",
+     "concern": "Medium"
+    },
+    {
+     "crop": "wheat",
+     "country": "Tunisia",
+     "stage": "Planting / early growth",
+     "season": "Rainfed wheat",
+     "area_kha": "560.3",
+     "share_of_national_pct": "100.0",
+     "percentile": "7.6",
+     "dry_pct_of_national": "99.8",
+     "wet_pct_of_national": "0.0",
+     "change_7d": "-1.0",
+     "problem": "dry",
+     "concern": "High"
+    },
+    {
+     "crop": "wheat",
+     "country": "Greece",
+     "stage": "Planting / early growth",
+     "season": "Mediterranean wheat",
+     "area_kha": "298.6",
+     "share_of_national_pct": "100.0",
+     "percentile": "68.3",
+     "dry_pct_of_national": "0.0",
+     "wet_pct_of_national": "40.1",
+     "change_7d": "-2.6",
+     "problem": "",
+     "concern": "Low"
+    },
+    {
+     "crop": "wheat",
+     "country": "United States of America",
+     "stage": "Planting / early growth",
+     "season": "Desert durum and winter wheat",
+     "area_kha": "97.9",
+     "share_of_national_pct": "0.7",
+     "percentile": "77.0",
+     "dry_pct_of_national": "0.0",
+     "wet_pct_of_national": "0.4",
+     "change_7d": "-5.5",
+     "problem": "wet",
+     "concern": "Low"
+    },
+    {
+     "crop": "wheat",
+     "country": "Portugal",
+     "stage": "Planting / early growth",
+     "season": "Mediterranean wheat",
+     "area_kha": "45.2",
+     "share_of_national_pct": "100.0",
+     "percentile": "28.8",
+     "dry_pct_of_national": "58.2",
+     "wet_pct_of_national": "0.0",
+     "change_7d": "8.8",
+     "problem": "dry",
+     "concern": "Medium"
+    },
+    {
+     "crop": "wheat",
+     "country": "Cyprus",
+     "stage": "Planting / early growth",
+     "season": "Mediterranean wheat",
+     "area_kha": "0.4",
+     "share_of_national_pct": "100.0",
+     "percentile": "90.4",
+     "dry_pct_of_national": "0.0",
+     "wet_pct_of_national": "100.0",
+     "change_7d": "1.3",
      "problem": "wet",
      "concern": "Medium"
     }
